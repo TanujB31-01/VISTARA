@@ -2,8 +2,7 @@
 import { useEffect, useMemo, useState } from "react";
 import "./index.css";
 
-const API = "http://127.0.0.1:8000";
-
+const API = "https://vistara-3.onrender.com";
 const FAMILIES = [
   { id: "F01", name: "Emergency Crash Carts" },
   { id: "F02", name: "Medical Supply Shelves" },
