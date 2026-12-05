@@ -1,0 +1,79 @@
+{
+  "image_id": "EC005",
+  "family": "F01",
+  "scene_id": "PILOT_EC",
+  "version": "V4",
+  "image_properties": {
+    "style": "photorealistic",
+    "background": "hospital",
+    "camera_view": "front_view",
+    "resolution": "1448x1086"
+  },
+  "objects": [
+    {
+      "class": "patient_monitor",
+      "count": 1,
+      "visibility": "visible",
+      "position": "upper_left",
+      "bbox": [
+        0.2058,
+        0.0783,
+        0.5352,
+        0.4098
+      ]
+    },
+    {
+      "class": "medical_supplies_container",
+      "count": 1,
+      "visibility": "visible",
+      "position": "upper_right",
+      "bbox": [
+        0.5525,
+        0.1934,
+        0.7873,
+        0.4254
+      ]
+    },
+    {
+      "class": "oxygen_mask",
+      "count": 2,
+      "visibility": "visible",
+      "position": "middle_left",
+      "bbox": [
+        0.1264,
+        0.4144,
+        0.4751,
+        0.5912
+      ]
+    },
+    {
+      "class": "medical_glove",
+      "count": 2,
+      "visibility": "visible",
+      "position": "lower_middle",
+      "bbox": [
+        0.4869,
+        0.5175,
+        0.8391,
+        0.6676
+      ]
+    },
+    {
+      "class": "syringe",
+      "count": 1,
+      "visibility": "visible",
+      "position": "middle_right",
+      "bbox": [
+        0.5767,
+        0.4466,
+        0.7907,
+        0.5175
+      ]
+    }
+  ],
+  "verification": {
+    "ground_truth_verified": false,
+    "verified_by": "",
+    "notes": "Two masks; bandage roll removed; syringe moved towards upper right. Verify visually. Bounding boxes are approximate and require human verification."
+  }
+}

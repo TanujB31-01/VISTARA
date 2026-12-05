@@ -1,0 +1,53 @@
+{
+    "project": "VISTARA",
+    "scoring_engine": "V2",
+    "model": "qwen2.5vl:3b",
+    "total_questions": 200,
+    "correct": 64,
+    "partial": 34,
+    "incorrect": 53,
+    "uncertain": 33,
+    "manual_review": 16,
+    "strict_accuracy_percentage": 32.0,
+    "weighted_automatic_accuracy_percentage": 54.84,
+    "automatic_scored_questions": 151,
+    "automatic_scoring_coverage_percentage": 75.5,
+    "uncertainty_percentage": 16.5,
+    "category_breakdown": {
+        "object_identification": {
+            "partial": 18,
+            "uncertain": 22
+        },
+        "object_counting": {
+            "correct": 23,
+            "incorrect": 27
+        },
+        "presence_absence": {
+            "correct": 40
+        },
+        "spatial_reasoning": {
+            "manual_review": 15,
+            "correct": 1,
+            "incorrect": 14
+        },
+        "missing_item_detection": {
+            "uncertain": 11,
+            "incorrect": 9
+        },
+        "visual_comparison": {
+            "partial": 16,
+            "manual_review": 1,
+            "incorrect": 3
+        }
+    },
+    "methodology_notes": [
+        "Identification penalizes recognized unsupported equipment claims.",
+        "Counting uses the requested object class rather than the first number in the response.",
+        "Spatial regions are derived from verified annotation bounding boxes.",
+        "Visual comparisons require separate first-image and second-image counts for full credit.",
+        "Comparison status alone receives partial credit, not full credit.",
+        "Missing-item questions currently test cross-family absent-object detection, not inventory readiness omissions.",
+        "Ambiguous answers are sent to manual review.",
+        "Scores are preliminary and require manual audit before benchmark claims."
+    ]
+}

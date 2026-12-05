@@ -1,0 +1,46 @@
+.env
+venv/
+__pycache__/
+*.pyc
+frontend/node_modules/
+frontend/dist/
+
+# Editor settings
+.vscode/
+
+# Generated annotation previews
+dataset/annotation_previews/
+*_annotated.png
+
+# Temporary generated images
+dataset/generated_test/
+
+# Python cache
+__pycache__/
+*.pyc
+
+# Temporary and test data
+dataset/generated_test/
+evaluation/test_gemini.py
+evaluation/list_models.py
+evaluation/*backup*.json
+evaluation/*damaged*.json
+evaluation/*original*.json
+evaluation/model_responses.json
+
+# Rejected image candidates
+dataset/rejected/
+
+# Duplicate image files
+*.png.png
+
+# Temporary generated images
+dataset/images/generated_test/
+
+# Backup and obsolete evaluation files
+*backup*
+*damaged*
+*original*
+
+# Accidental duplicate filename
+dataset/images/F01/candidates/F01_S01_V2..png

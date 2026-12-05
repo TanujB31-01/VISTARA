@@ -1,0 +1,151 @@
+{
+    "image_id": "F04_S04_V0",
+    "image_path": "dataset/images/F04/candidates/F04_S04_V0.png",
+    "image_properties": {
+        "style": "photorealistic",
+        "width": 1200,
+        "height": 896
+    },
+    "objects": [
+        {
+            "class": "gauze_pad",
+            "bbox": [
+                302,
+                287,
+                530,
+                433
+            ],
+            "bbox_normalized": [
+                0.251667,
+                0.320312,
+                0.441667,
+                0.483259
+            ],
+            "visibility": "visible"
+        },
+        {
+            "class": "gauze_pad",
+            "bbox": [
+                196,
+                402,
+                415,
+                536
+            ],
+            "bbox_normalized": [
+                0.163333,
+                0.448661,
+                0.345833,
+                0.598214
+            ],
+            "visibility": "visible"
+        },
+        {
+            "class": "bandage_roll",
+            "bbox": [
+                380,
+                380,
+                549,
+                552
+            ],
+            "bbox_normalized": [
+                0.316667,
+                0.424107,
+                0.4575,
+                0.616071
+            ],
+            "visibility": "visible"
+        },
+        {
+            "class": "bandage_roll",
+            "bbox": [
+                467,
+                404,
+                632,
+                564
+            ],
+            "bbox_normalized": [
+                0.389167,
+                0.450893,
+                0.526667,
+                0.629464
+            ],
+            "visibility": "visible"
+        },
+        {
+            "class": "medical_tape_roll",
+            "bbox": [
+                680,
+                321,
+                805,
+                442
+            ],
+            "bbox_normalized": [
+                0.566667,
+                0.358259,
+                0.670833,
+                0.493304
+            ],
+            "visibility": "visible"
+        },
+        {
+            "class": "medical_tape_roll",
+            "bbox": [
+                644,
+                392,
+                763,
+                504
+            ],
+            "bbox_normalized": [
+                0.536667,
+                0.4375,
+                0.635833,
+                0.5625
+            ],
+            "visibility": "visible"
+        },
+        {
+            "class": "scissors",
+            "bbox": [
+                659,
+                412,
+                899,
+                621
+            ],
+            "bbox_normalized": [
+                0.549167,
+                0.459821,
+                0.749167,
+                0.69308
+            ],
+            "visibility": "visible"
+        },
+        {
+            "class": "forceps",
+            "bbox": [
+                854,
+                431,
+                1005,
+                657
+            ],
+            "bbox_normalized": [
+                0.711667,
+                0.481027,
+                0.8375,
+                0.733259
+            ],
+            "visibility": "visible"
+        }
+    ],
+    "object_counts": {
+        "gauze_pad": 2,
+        "bandage_roll": 2,
+        "medical_tape_roll": 2,
+        "scissors": 1,
+        "forceps": 1
+    },
+    "verification": {
+        "ground_truth_verified": true,
+        "verified_by": "manual_visual_inspection",
+        "notes": "All 8 annotation boxes visually inspected and approved. Two gauze pads, two bandage rolls, two medical tape rolls, one individual scissor, and one individual forceps."
+    }
+}

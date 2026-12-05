@@ -1,0 +1,58 @@
+{
+    "project": "VISTARA",
+    "scoring_engine": "V3.1",
+    "model": "qwen2.5vl:3b",
+    "total_questions": 200,
+    "correct": 65,
+    "partial": 32,
+    "incorrect": 55,
+    "uncertain": 33,
+    "manual_review": 15,
+    "strict_accuracy_percentage": 32.5,
+    "weighted_automatic_accuracy_percentage": 54.48,
+    "automatic_scored_questions": 152,
+    "automatic_scoring_coverage_percentage": 76.0,
+    "uncertainty_percentage": 16.5,
+    "category_breakdown": {
+        "object_identification": {
+            "partial": 18,
+            "uncertain": 22
+        },
+        "object_counting": {
+            "correct": 23,
+            "incorrect": 27
+        },
+        "presence_absence": {
+            "correct": 40
+        },
+        "spatial_reasoning": {
+            "manual_review": 12,
+            "correct": 2,
+            "incorrect": 16
+        },
+        "missing_item_detection": {
+            "uncertain": 11,
+            "incorrect": 9
+        },
+        "visual_comparison": {
+            "partial": 14,
+            "manual_review": 3,
+            "incorrect": 3
+        }
+    },
+    "methodology_notes": [
+        "V3.1 uses separate output files and preserves V2 results.",
+        "Identification uses class-level precision and recall.",
+        "Recognized unsupported equipment claims count as false positives.",
+        "Counting uses class aliases and nearby number expressions.",
+        "Spatial answers are parsed after removing repeated question wording.",
+        "Equivalent top/upper and bottom/lower region labels are normalized.",
+        "Generic or ambiguous spatial descriptions are sent to manual review.",
+        "Spatial ground truth is checked against verified annotations.",
+        "Comparison checks status and separate first/second image counts.",
+        "Contradictory comparison statements are sent to manual review.",
+        "Missing-item questions test cross-family absent-object detection, not clinical inventory readiness.",
+        "Uncertain answers are reported separately.",
+        "All metrics remain preliminary until manual validation."
+    ]
+}

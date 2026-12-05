@@ -1,0 +1,150 @@
+{
+    "image_id": "F02_S04_V0",
+    "image_path": "dataset/images/F02/candidates/F02_S04_V0.png",
+    "image_properties": {
+        "style": "photorealistic",
+        "width": 1200,
+        "height": 896
+    },
+    "objects": [
+        {
+            "class": "gauze_pack",
+            "bbox": [
+                182,
+                219,
+                379,
+                426
+            ],
+            "bbox_normalized": [
+                0.151667,
+                0.24442,
+                0.315833,
+                0.475446
+            ],
+            "visibility": "visible"
+        },
+        {
+            "class": "gauze_pack",
+            "bbox": [
+                401,
+                248,
+                594,
+                413
+            ],
+            "bbox_normalized": [
+                0.334167,
+                0.276786,
+                0.495,
+                0.460938
+            ],
+            "visibility": "visible"
+        },
+        {
+            "class": "bandage_roll",
+            "bbox": [
+                631,
+                205,
+                724,
+                412
+            ],
+            "bbox_normalized": [
+                0.525833,
+                0.228795,
+                0.603333,
+                0.459821
+            ],
+            "visibility": "visible"
+        },
+        {
+            "class": "bandage_roll",
+            "bbox": [
+                759,
+                205,
+                879,
+                415
+            ],
+            "bbox_normalized": [
+                0.6325,
+                0.228795,
+                0.7325,
+                0.46317
+            ],
+            "visibility": "visible"
+        },
+        {
+            "class": "bandage_roll",
+            "bbox": [
+                913,
+                200,
+                1018,
+                415
+            ],
+            "bbox_normalized": [
+                0.760833,
+                0.223214,
+                0.848333,
+                0.46317
+            ],
+            "visibility": "visible"
+        },
+        {
+            "class": "medical_tape_roll",
+            "bbox": [
+                212,
+                570,
+                353,
+                742
+            ],
+            "bbox_normalized": [
+                0.176667,
+                0.636161,
+                0.294167,
+                0.828125
+            ],
+            "visibility": "visible"
+        },
+        {
+            "class": "gloves_pair",
+            "bbox": [
+                424,
+                609,
+                671,
+                758
+            ],
+            "bbox_normalized": [
+                0.353333,
+                0.679688,
+                0.559167,
+                0.845982
+            ],
+            "visibility": "visible"
+        },
+        {
+            "class": "gloves_pair",
+            "bbox": [
+                727,
+                602,
+                980,
+                768
+            ],
+            "bbox_normalized": [
+                0.605833,
+                0.671875,
+                0.816667,
+                0.857143
+            ],
+            "visibility": "visible"
+        }
+    ],
+    "object_counts": {
+        "gauze_pack": 2,
+        "bandage_roll": 3,
+        "medical_tape_roll": 1,
+        "gloves_pair": 2
+    },
+    "verification": {
+        "ground_truth_verified": true,
+        "verified_by": "manual_visual_inspection",
+        "notes": "All 8 objects and bounding boxes visually inspected and approved."
+    }
+}

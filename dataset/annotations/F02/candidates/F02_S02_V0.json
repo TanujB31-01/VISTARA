@@ -1,0 +1,118 @@
+{
+    "image_id": "F02_S02_V0",
+    "image_path": "dataset/images/F02/candidates/F02_S02_V0.png",
+    "image_properties": {
+        "style": "photorealistic",
+        "width": 1200,
+        "height": 896
+    },
+    "objects": [
+        {
+            "class": "gauze_pack",
+            "bbox": [
+                51,
+                330,
+                268,
+                594
+            ],
+            "bbox_normalized": [
+                0.0425,
+                0.368304,
+                0.223333,
+                0.662946
+            ],
+            "visibility": "visible"
+        },
+        {
+            "class": "gauze_pack",
+            "bbox": [
+                287,
+                343,
+                483,
+                585
+            ],
+            "bbox_normalized": [
+                0.239167,
+                0.382812,
+                0.4025,
+                0.652902
+            ],
+            "visibility": "visible"
+        },
+        {
+            "class": "bandage_roll",
+            "bbox": [
+                515,
+                337,
+                611,
+                589
+            ],
+            "bbox_normalized": [
+                0.429167,
+                0.376116,
+                0.509167,
+                0.657366
+            ],
+            "visibility": "visible"
+        },
+        {
+            "class": "medical_tape_roll",
+            "bbox": [
+                644,
+                424,
+                736,
+                572
+            ],
+            "bbox_normalized": [
+                0.536667,
+                0.473214,
+                0.613333,
+                0.638393
+            ],
+            "visibility": "visible"
+        },
+        {
+            "class": "medical_tape_roll",
+            "bbox": [
+                762,
+                431,
+                867,
+                570
+            ],
+            "bbox_normalized": [
+                0.635,
+                0.481027,
+                0.7225,
+                0.636161
+            ],
+            "visibility": "visible"
+        },
+        {
+            "class": "gloves_pair",
+            "bbox": [
+                884,
+                474,
+                1185,
+                585
+            ],
+            "bbox_normalized": [
+                0.736667,
+                0.529018,
+                0.9875,
+                0.652902
+            ],
+            "visibility": "visible"
+        }
+    ],
+    "object_counts": {
+        "gauze_pack": 2,
+        "bandage_roll": 1,
+        "medical_tape_roll": 2,
+        "gloves_pair": 1
+    },
+    "verification": {
+        "ground_truth_verified": true,
+        "verified_by": "manual_visual_inspection",
+        "notes": "All 6 objects and bounding boxes visually inspected and approved."
+    }
+}

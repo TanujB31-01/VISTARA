@@ -1,0 +1,91 @@
+{
+  "image_id": "EC004",
+  "family": "F01",
+  "scene_id": "PILOT_EC",
+  "version": "V3",
+  "image_properties": {
+    "style": "photorealistic",
+    "background": "hospital",
+    "camera_view": "front_view",
+    "resolution": "1448x1086"
+  },
+  "objects": [
+    {
+      "class": "patient_monitor",
+      "count": 1,
+      "visibility": "visible",
+      "position": "upper_left",
+      "bbox": [
+        0.2058,
+        0.0783,
+        0.5352,
+        0.4098
+      ]
+    },
+    {
+      "class": "medical_supplies_container",
+      "count": 1,
+      "visibility": "visible",
+      "position": "upper_right",
+      "bbox": [
+        0.5525,
+        0.1934,
+        0.7873,
+        0.4254
+      ]
+    },
+    {
+      "class": "oxygen_mask",
+      "count": 2,
+      "visibility": "visible",
+      "position": "middle_left",
+      "bbox": [
+        0.1264,
+        0.4144,
+        0.4751,
+        0.5912
+      ]
+    },
+    {
+      "class": "bandage_roll",
+      "count": 1,
+      "visibility": "visible",
+      "position": "middle_right",
+      "bbox": [
+        0.6823,
+        0.3978,
+        0.8439,
+        0.5451
+      ]
+    },
+    {
+      "class": "medical_glove",
+      "count": 2,
+      "visibility": "visible",
+      "position": "lower_middle",
+      "bbox": [
+        0.4365,
+        0.5313,
+        0.779,
+        0.6768
+      ]
+    },
+    {
+      "class": "syringe",
+      "count": 1,
+      "visibility": "visible",
+      "position": "middle_right",
+      "bbox": [
+        0.5456,
+        0.4622,
+        0.7493,
+        0.5571
+      ]
+    }
+  ],
+  "verification": {
+    "ground_truth_verified": false,
+    "verified_by": "",
+    "notes": "Two masks; syringe moved right; gloves shifted left. Verify overlap and exact positions visually. Bounding boxes are approximate and require human verification."
+  }
+}

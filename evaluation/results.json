@@ -1,0 +1,203 @@
+{
+    "model": "qwen2.5vl:3b",
+    "total_questions": 15,
+    "correct": 9,
+    "partial": 2,
+    "incorrect": 0,
+    "abstained": 4,
+    "exact_accuracy": 60.0,
+    "weighted_score": 66.67,
+    "coverage": 73.33,
+    "abstention_rate": 26.67,
+    "answered_question_accuracy": 81.82,
+    "category_performance": {
+        "count": {
+            "total": 5,
+            "correct": 5,
+            "partial": 0,
+            "incorrect": 0,
+            "abstained": 0,
+            "weighted_score": 5.0,
+            "weighted_accuracy": 100.0
+        },
+        "boolean": {
+            "total": 6,
+            "correct": 4,
+            "partial": 0,
+            "incorrect": 0,
+            "abstained": 2,
+            "weighted_score": 4.0,
+            "weighted_accuracy": 66.67
+        },
+        "position": {
+            "total": 2,
+            "correct": 0,
+            "partial": 2,
+            "incorrect": 0,
+            "abstained": 0,
+            "weighted_score": 1.0,
+            "weighted_accuracy": 50.0
+        },
+        "missing_object": {
+            "total": 2,
+            "correct": 0,
+            "partial": 0,
+            "incorrect": 0,
+            "abstained": 2,
+            "weighted_score": 0.0,
+            "weighted_accuracy": 0.0
+        }
+    },
+    "results": [
+        {
+            "question_id": "Q001",
+            "image_id": "EC001",
+            "answer_type": "count",
+            "question": "How many oxygen masks are visible on the medical cart?",
+            "ground_truth": 1,
+            "model_answer": "1",
+            "result": "CORRECT",
+            "score": 1.0
+        },
+        {
+            "question_id": "Q002",
+            "image_id": "EC001",
+            "answer_type": "boolean",
+            "question": "Is a bandage roll visible on the cart?",
+            "ground_truth": true,
+            "model_answer": "Yes",
+            "result": "CORRECT",
+            "score": 1.0
+        },
+        {
+            "question_id": "Q003",
+            "image_id": "EC001",
+            "answer_type": "position",
+            "question": "Where is the syringe positioned?",
+            "ground_truth": "front_middle",
+            "model_answer": "On the table",
+            "result": "PARTIAL",
+            "score": 0.5
+        },
+        {
+            "question_id": "Q004",
+            "image_id": "EC002",
+            "answer_type": "count",
+            "question": "How many oxygen masks are visible on the cart?",
+            "ground_truth": 0,
+            "model_answer": "0",
+            "result": "CORRECT",
+            "score": 1.0
+        },
+        {
+            "question_id": "Q005",
+            "image_id": "EC002",
+            "answer_type": "boolean",
+            "question": "Is the bandage roll visible?",
+            "ground_truth": true,
+            "model_answer": "Yes",
+            "result": "CORRECT",
+            "score": 1.0
+        },
+        {
+            "question_id": "Q006",
+            "image_id": "EC002",
+            "answer_type": "missing_object",
+            "question": "Which item is missing compared with the baseline setup?",
+            "ground_truth": "oxygen_mask",
+            "model_answer": "uncertain",
+            "result": "ABSTAINED",
+            "score": 0.0
+        },
+        {
+            "question_id": "Q007",
+            "image_id": "EC003",
+            "answer_type": "count",
+            "question": "How many oxygen masks are visible?",
+            "ground_truth": 2,
+            "model_answer": "2",
+            "result": "CORRECT",
+            "score": 1.0
+        },
+        {
+            "question_id": "Q008",
+            "image_id": "EC003",
+            "answer_type": "boolean",
+            "question": "Is a syringe visible on the cart?",
+            "ground_truth": true,
+            "model_answer": "Yes",
+            "result": "CORRECT",
+            "score": 1.0
+        },
+        {
+            "question_id": "Q009",
+            "image_id": "EC003",
+            "answer_type": "boolean",
+            "question": "Does the image contain more than one oxygen mask?",
+            "ground_truth": true,
+            "model_answer": "Yes",
+            "result": "CORRECT",
+            "score": 1.0
+        },
+        {
+            "question_id": "Q010",
+            "image_id": "EC004",
+            "answer_type": "count",
+            "question": "How many oxygen masks are visible?",
+            "ground_truth": 2,
+            "model_answer": "2",
+            "result": "CORRECT",
+            "score": 1.0
+        },
+        {
+            "question_id": "Q011",
+            "image_id": "EC004",
+            "answer_type": "position",
+            "question": "Where is the syringe positioned?",
+            "ground_truth": "upper_right_near_bandage",
+            "model_answer": "On the tray",
+            "result": "PARTIAL",
+            "score": 0.5
+        },
+        {
+            "question_id": "Q012",
+            "image_id": "EC004",
+            "answer_type": "boolean",
+            "question": "Is the bandage roll still visible?",
+            "ground_truth": true,
+            "model_answer": "uncertain",
+            "result": "ABSTAINED",
+            "score": 0.0
+        },
+        {
+            "question_id": "Q013",
+            "image_id": "EC005",
+            "answer_type": "boolean",
+            "question": "Is the bandage roll visible on the cart?",
+            "ground_truth": false,
+            "model_answer": "uncertain",
+            "result": "ABSTAINED",
+            "score": 0.0
+        },
+        {
+            "question_id": "Q014",
+            "image_id": "EC005",
+            "answer_type": "count",
+            "question": "How many oxygen masks are visible?",
+            "ground_truth": 2,
+            "model_answer": "2",
+            "result": "CORRECT",
+            "score": 1.0
+        },
+        {
+            "question_id": "Q015",
+            "image_id": "EC005",
+            "answer_type": "missing_object",
+            "question": "Which item is missing from the cart compared with the setup containing the bandage roll?",
+            "ground_truth": "bandage_roll",
+            "model_answer": "uncertain",
+            "result": "ABSTAINED",
+            "score": 0.0
+        }
+    ]
+}

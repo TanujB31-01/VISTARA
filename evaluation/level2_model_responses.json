@@ -1,0 +1,3472 @@
+[
+    {
+        "question_id": "QL2-001",
+        "image_id": "F01_S01_V1",
+        "image_ids": [
+            "F01_S01_V1"
+        ],
+        "category": "object_identification",
+        "model_name": "qwen2.5vl:3b",
+        "question": "Which equipment categories are visible in this emergency crash cart image?",
+        "answer_type": "list",
+        "ground_truth": [
+            "bandage_roll",
+            "gloves",
+            "oxygen_mask",
+            "syringe"
+        ],
+        "model_answer": "Ventilator, IV, gloves, syringe, bandage, mask",
+        "status": "success"
+    },
+    {
+        "question_id": "QL2-002",
+        "image_id": "F01_S01_V2",
+        "image_ids": [
+            "F01_S01_V2"
+        ],
+        "category": "object_identification",
+        "model_name": "qwen2.5vl:3b",
+        "question": "Which equipment categories are visible in this emergency crash cart image?",
+        "answer_type": "list",
+        "ground_truth": [
+            "bandage_roll",
+            "gloves",
+            "oxygen_mask",
+            "syringe"
+        ],
+        "model_answer": "Uncertain",
+        "status": "success"
+    },
+    {
+        "question_id": "QL2-003",
+        "image_id": "F01_S02_V0",
+        "image_ids": [
+            "F01_S02_V0"
+        ],
+        "category": "object_identification",
+        "model_name": "qwen2.5vl:3b",
+        "question": "Which equipment categories are visible in this emergency crash cart image?",
+        "answer_type": "list",
+        "ground_truth": [
+            "bandage_roll",
+            "gloves",
+            "oxygen_mask",
+            "syringe"
+        ],
+        "model_answer": "Ventilator, IV, gloves, syringe, bandage, monitor",
+        "status": "success"
+    },
+    {
+        "question_id": "QL2-004",
+        "image_id": "F01_S02_V1",
+        "image_ids": [
+            "F01_S02_V1"
+        ],
+        "category": "object_identification",
+        "model_name": "qwen2.5vl:3b",
+        "question": "Which equipment categories are visible in this emergency crash cart image?",
+        "answer_type": "list",
+        "ground_truth": [
+            "bandage_roll",
+            "gloves",
+            "oxygen_mask",
+            "syringe"
+        ],
+        "model_answer": "Uncertain",
+        "status": "success"
+    },
+    {
+        "question_id": "QL2-005",
+        "image_id": "F01_S03_V0",
+        "image_ids": [
+            "F01_S03_V0"
+        ],
+        "category": "object_identification",
+        "model_name": "qwen2.5vl:3b",
+        "question": "Which equipment categories are visible in this emergency crash cart image?",
+        "answer_type": "list",
+        "ground_truth": [
+            "bandage_roll",
+            "gloves",
+            "oxygen_mask",
+            "syringe"
+        ],
+        "model_answer": "Ventilator, gloves, bandages, syringes, oxygen masks",
+        "status": "success"
+    },
+    {
+        "question_id": "QL2-006",
+        "image_id": "F01_S03_V1",
+        "image_ids": [
+            "F01_S03_V1"
+        ],
+        "category": "object_identification",
+        "model_name": "qwen2.5vl:3b",
+        "question": "Which equipment categories are visible in this emergency crash cart image?",
+        "answer_type": "list",
+        "ground_truth": [
+            "bandage_roll",
+            "gloves",
+            "oxygen_mask",
+            "syringe"
+        ],
+        "model_answer": "Uncertain",
+        "status": "success"
+    },
+    {
+        "question_id": "QL2-007",
+        "image_id": "F01_S04_V0",
+        "image_ids": [
+            "F01_S04_V0"
+        ],
+        "category": "object_identification",
+        "model_name": "qwen2.5vl:3b",
+        "question": "Which equipment categories are visible in this emergency crash cart image?",
+        "answer_type": "list",
+        "ground_truth": [
+            "bandage_roll",
+            "gloves",
+            "oxygen_mask",
+            "syringe"
+        ],
+        "model_answer": "Uncertain",
+        "status": "success"
+    },
+    {
+        "question_id": "QL2-008",
+        "image_id": "F01_S04_V1",
+        "image_ids": [
+            "F01_S04_V1"
+        ],
+        "category": "object_identification",
+        "model_name": "qwen2.5vl:3b",
+        "question": "Which equipment categories are visible in this emergency crash cart image?",
+        "answer_type": "list",
+        "ground_truth": [
+            "bandage_roll",
+            "gloves",
+            "oxygen_mask",
+            "syringe"
+        ],
+        "model_answer": "Uncertain",
+        "status": "success"
+    },
+    {
+        "question_id": "QL2-009",
+        "image_id": "F01_S05_V0",
+        "image_ids": [
+            "F01_S05_V0"
+        ],
+        "category": "object_identification",
+        "model_name": "qwen2.5vl:3b",
+        "question": "Which equipment categories are visible in this emergency crash cart image?",
+        "answer_type": "list",
+        "ground_truth": [
+            "bandage_roll",
+            "gloves",
+            "oxygen_mask",
+            "syringe"
+        ],
+        "model_answer": "Uncertain",
+        "status": "success"
+    },
+    {
+        "question_id": "QL2-010",
+        "image_id": "F01_S05_V1",
+        "image_ids": [
+            "F01_S05_V1"
+        ],
+        "category": "object_identification",
+        "model_name": "qwen2.5vl:3b",
+        "question": "Which equipment categories are visible in this emergency crash cart image?",
+        "answer_type": "list",
+        "ground_truth": [
+            "bandage_roll",
+            "gloves",
+            "oxygen_mask",
+            "syringe"
+        ],
+        "model_answer": "Uncertain",
+        "status": "success"
+    },
+    {
+        "question_id": "QL2-011",
+        "image_id": "F02_S01_V0",
+        "image_ids": [
+            "F02_S01_V0"
+        ],
+        "category": "object_identification",
+        "model_name": "qwen2.5vl:3b",
+        "question": "Which equipment categories are visible in this medical supply shelf image?",
+        "answer_type": "list",
+        "ground_truth": [
+            "bandage_roll",
+            "gauze_pack",
+            "gloves_pair",
+            "medical_tape_roll"
+        ],
+        "model_answer": "Uncertain",
+        "status": "success"
+    },
+    {
+        "question_id": "QL2-012",
+        "image_id": "F02_S01_V1",
+        "image_ids": [
+            "F02_S01_V1"
+        ],
+        "category": "object_identification",
+        "model_name": "qwen2.5vl:3b",
+        "question": "Which equipment categories are visible in this medical supply shelf image?",
+        "answer_type": "list",
+        "ground_truth": [
+            "bandage_roll",
+            "gauze_pack",
+            "gloves_pair",
+            "medical_tape_roll"
+        ],
+        "model_answer": "Uncertain",
+        "status": "success"
+    },
+    {
+        "question_id": "QL2-013",
+        "image_id": "F02_S02_V0",
+        "image_ids": [
+            "F02_S02_V0"
+        ],
+        "category": "object_identification",
+        "model_name": "qwen2.5vl:3b",
+        "question": "Which equipment categories are visible in this medical supply shelf image?",
+        "answer_type": "list",
+        "ground_truth": [
+            "bandage_roll",
+            "gauze_pack",
+            "gloves_pair",
+            "medical_tape_roll"
+        ],
+        "model_answer": "Uncertain",
+        "status": "success"
+    },
+    {
+        "question_id": "QL2-014",
+        "image_id": "F02_S02_V1",
+        "image_ids": [
+            "F02_S02_V1"
+        ],
+        "category": "object_identification",
+        "model_name": "qwen2.5vl:3b",
+        "question": "Which equipment categories are visible in this medical supply shelf image?",
+        "answer_type": "list",
+        "ground_truth": [
+            "bandage_roll",
+            "gauze_pack",
+            "gloves_pair",
+            "medical_tape_roll"
+        ],
+        "model_answer": "Gauze, bandages, gloves",
+        "status": "success"
+    },
+    {
+        "question_id": "QL2-015",
+        "image_id": "F02_S03_V0",
+        "image_ids": [
+            "F02_S03_V0"
+        ],
+        "category": "object_identification",
+        "model_name": "qwen2.5vl:3b",
+        "question": "Which equipment categories are visible in this medical supply shelf image?",
+        "answer_type": "list",
+        "ground_truth": [
+            "bandage_roll",
+            "gauze_pack",
+            "gloves_pair",
+            "medical_tape_roll"
+        ],
+        "model_answer": "Uncertain",
+        "status": "success"
+    },
+    {
+        "question_id": "QL2-016",
+        "image_id": "F02_S03_V1",
+        "image_ids": [
+            "F02_S03_V1"
+        ],
+        "category": "object_identification",
+        "model_name": "qwen2.5vl:3b",
+        "question": "Which equipment categories are visible in this medical supply shelf image?",
+        "answer_type": "list",
+        "ground_truth": [
+            "bandage_roll",
+            "gauze_pack",
+            "gloves_pair",
+            "medical_tape_roll"
+        ],
+        "model_answer": "Bandages, gloves",
+        "status": "success"
+    },
+    {
+        "question_id": "QL2-017",
+        "image_id": "F02_S04_V0",
+        "image_ids": [
+            "F02_S04_V0"
+        ],
+        "category": "object_identification",
+        "model_name": "qwen2.5vl:3b",
+        "question": "Which equipment categories are visible in this medical supply shelf image?",
+        "answer_type": "list",
+        "ground_truth": [
+            "bandage_roll",
+            "gauze_pack",
+            "gloves_pair",
+            "medical_tape_roll"
+        ],
+        "model_answer": "Bandages, gloves, and gauze.",
+        "status": "success"
+    },
+    {
+        "question_id": "QL2-018",
+        "image_id": "F02_S04_V1",
+        "image_ids": [
+            "F02_S04_V1"
+        ],
+        "category": "object_identification",
+        "model_name": "qwen2.5vl:3b",
+        "question": "Which equipment categories are visible in this medical supply shelf image?",
+        "answer_type": "list",
+        "ground_truth": [
+            "bandage_roll",
+            "gauze_pack",
+            "gloves_pair",
+            "medical_tape_roll"
+        ],
+        "model_answer": "Gloves, bandages, and bandages",
+        "status": "success"
+    },
+    {
+        "question_id": "QL2-019",
+        "image_id": "F02_S05_V0",
+        "image_ids": [
+            "F02_S05_V0"
+        ],
+        "category": "object_identification",
+        "model_name": "qwen2.5vl:3b",
+        "question": "Which equipment categories are visible in this medical supply shelf image?",
+        "answer_type": "list",
+        "ground_truth": [
+            "bandage_roll",
+            "gauze_pack",
+            "gloves_pair",
+            "medical_tape_roll"
+        ],
+        "model_answer": "Uncertain",
+        "status": "success"
+    },
+    {
+        "question_id": "QL2-020",
+        "image_id": "F02_S05_V1",
+        "image_ids": [
+            "F02_S05_V1"
+        ],
+        "category": "object_identification",
+        "model_name": "qwen2.5vl:3b",
+        "question": "Which equipment categories are visible in this medical supply shelf image?",
+        "answer_type": "list",
+        "ground_truth": [
+            "bandage_roll",
+            "gauze_pack",
+            "gloves_pair",
+            "medical_tape_roll"
+        ],
+        "model_answer": "Bandages, gloves, and medical supplies.",
+        "status": "success"
+    },
+    {
+        "question_id": "QL2-021",
+        "image_id": "F03_S01_V0",
+        "image_ids": [
+            "F03_S01_V0"
+        ],
+        "category": "object_identification",
+        "model_name": "qwen2.5vl:3b",
+        "question": "Which equipment categories are visible in this respiratory equipment station image?",
+        "answer_type": "list",
+        "ground_truth": [
+            "nebulizer_cup",
+            "oxygen_mask",
+            "oxygen_tubing_coil",
+            "portable_oxygen_cylinder"
+        ],
+        "model_answer": "Uncertain",
+        "status": "success"
+    },
+    {
+        "question_id": "QL2-022",
+        "image_id": "F03_S01_V1",
+        "image_ids": [
+            "F03_S01_V1"
+        ],
+        "category": "object_identification",
+        "model_name": "qwen2.5vl:3b",
+        "question": "Which equipment categories are visible in this respiratory equipment station image?",
+        "answer_type": "list",
+        "ground_truth": [
+            "nebulizer_cup",
+            "oxygen_mask",
+            "oxygen_tubing_coil",
+            "portable_oxygen_cylinder"
+        ],
+        "model_answer": "Uncertain",
+        "status": "success"
+    },
+    {
+        "question_id": "QL2-023",
+        "image_id": "F03_S02_V0",
+        "image_ids": [
+            "F03_S02_V0"
+        ],
+        "category": "object_identification",
+        "model_name": "qwen2.5vl:3b",
+        "question": "Which equipment categories are visible in this respiratory equipment station image?",
+        "answer_type": "list",
+        "ground_truth": [
+            "nebulizer_cup",
+            "oxygen_mask",
+            "oxygen_tubing_coil",
+            "portable_oxygen_cylinder"
+        ],
+        "model_answer": "Uncertain",
+        "status": "success"
+    },
+    {
+        "question_id": "QL2-024",
+        "image_id": "F03_S02_V1",
+        "image_ids": [
+            "F03_S02_V1"
+        ],
+        "category": "object_identification",
+        "model_name": "qwen2.5vl:3b",
+        "question": "Which equipment categories are visible in this respiratory equipment station image?",
+        "answer_type": "list",
+        "ground_truth": [
+            "nebulizer_cup",
+            "oxygen_mask",
+            "oxygen_tubing_coil",
+            "portable_oxygen_cylinder"
+        ],
+        "model_answer": "Uncertain",
+        "status": "success"
+    },
+    {
+        "question_id": "QL2-025",
+        "image_id": "F03_S03_V0",
+        "image_ids": [
+            "F03_S03_V0"
+        ],
+        "category": "object_identification",
+        "model_name": "qwen2.5vl:3b",
+        "question": "Which equipment categories are visible in this respiratory equipment station image?",
+        "answer_type": "list",
+        "ground_truth": [
+            "nebulizer_cup",
+            "oxygen_mask",
+            "oxygen_tubing_coil",
+            "portable_oxygen_cylinder"
+        ],
+        "model_answer": "Uncertain",
+        "status": "success"
+    },
+    {
+        "question_id": "QL2-026",
+        "image_id": "F03_S03_V1",
+        "image_ids": [
+            "F03_S03_V1"
+        ],
+        "category": "object_identification",
+        "model_name": "qwen2.5vl:3b",
+        "question": "Which equipment categories are visible in this respiratory equipment station image?",
+        "answer_type": "list",
+        "ground_truth": [
+            "nebulizer_cup",
+            "oxygen_mask",
+            "oxygen_tubing_coil",
+            "portable_oxygen_cylinder"
+        ],
+        "model_answer": "Uncertain",
+        "status": "success"
+    },
+    {
+        "question_id": "QL2-027",
+        "image_id": "F03_S04_V0",
+        "image_ids": [
+            "F03_S04_V0"
+        ],
+        "category": "object_identification",
+        "model_name": "qwen2.5vl:3b",
+        "question": "Which equipment categories are visible in this respiratory equipment station image?",
+        "answer_type": "list",
+        "ground_truth": [
+            "nebulizer_cup",
+            "oxygen_mask",
+            "oxygen_tubing_coil",
+            "portable_oxygen_cylinder"
+        ],
+        "model_answer": "Uncertain",
+        "status": "success"
+    },
+    {
+        "question_id": "QL2-028",
+        "image_id": "F03_S04_V1",
+        "image_ids": [
+            "F03_S04_V1"
+        ],
+        "category": "object_identification",
+        "model_name": "qwen2.5vl:3b",
+        "question": "Which equipment categories are visible in this respiratory equipment station image?",
+        "answer_type": "list",
+        "ground_truth": [
+            "nebulizer_cup",
+            "oxygen_mask",
+            "oxygen_tubing_coil",
+            "portable_oxygen_cylinder"
+        ],
+        "model_answer": "Uncertain",
+        "status": "success"
+    },
+    {
+        "question_id": "QL2-029",
+        "image_id": "F03_S05_V0",
+        "image_ids": [
+            "F03_S05_V0"
+        ],
+        "category": "object_identification",
+        "model_name": "qwen2.5vl:3b",
+        "question": "Which equipment categories are visible in this respiratory equipment station image?",
+        "answer_type": "list",
+        "ground_truth": [
+            "nebulizer_cup",
+            "oxygen_mask",
+            "oxygen_tubing_coil",
+            "portable_oxygen_cylinder"
+        ],
+        "model_answer": "Uncertain",
+        "status": "success"
+    },
+    {
+        "question_id": "QL2-030",
+        "image_id": "F03_S05_V1",
+        "image_ids": [
+            "F03_S05_V1"
+        ],
+        "category": "object_identification",
+        "model_name": "qwen2.5vl:3b",
+        "question": "Which equipment categories are visible in this respiratory equipment station image?",
+        "answer_type": "list",
+        "ground_truth": [
+            "nebulizer_cup",
+            "oxygen_mask",
+            "oxygen_tubing_coil",
+            "portable_oxygen_cylinder"
+        ],
+        "model_answer": "Uncertain",
+        "status": "success"
+    },
+    {
+        "question_id": "QL2-031",
+        "image_id": "F04_S01_V0",
+        "image_ids": [
+            "F04_S01_V0"
+        ],
+        "category": "object_identification",
+        "model_name": "qwen2.5vl:3b",
+        "question": "Which equipment categories are visible in this wound-care supply tray image?",
+        "answer_type": "list",
+        "ground_truth": [
+            "bandage_roll",
+            "forceps",
+            "gauze_pad",
+            "medical_tape_roll",
+            "scissors"
+        ],
+        "model_answer": "Surgical scissors, bandages, and gauze.",
+        "status": "success"
+    },
+    {
+        "question_id": "QL2-032",
+        "image_id": "F04_S01_V1",
+        "image_ids": [
+            "F04_S01_V1"
+        ],
+        "category": "object_identification",
+        "model_name": "qwen2.5vl:3b",
+        "question": "Which equipment categories are visible in this wound-care supply tray image?",
+        "answer_type": "list",
+        "ground_truth": [
+            "bandage_roll",
+            "forceps",
+            "gauze_pad",
+            "medical_tape_roll",
+            "scissors"
+        ],
+        "model_answer": "The equipment categories visible in this wound-care supply tray image are:\n\n1. Bandages\n2. Scissors\n3. Sterile cloths",
+        "status": "success"
+    },
+    {
+        "question_id": "QL2-033",
+        "image_id": "F04_S02_V0",
+        "image_ids": [
+            "F04_S02_V0"
+        ],
+        "category": "object_identification",
+        "model_name": "qwen2.5vl:3b",
+        "question": "Which equipment categories are visible in this wound-care supply tray image?",
+        "answer_type": "list",
+        "ground_truth": [
+            "bandage_roll",
+            "forceps",
+            "gauze_pad",
+            "medical_tape_roll",
+            "scissors"
+        ],
+        "model_answer": "Bandages, scissors, tweezers",
+        "status": "success"
+    },
+    {
+        "question_id": "QL2-034",
+        "image_id": "F04_S02_V1",
+        "image_ids": [
+            "F04_S02_V1"
+        ],
+        "category": "object_identification",
+        "model_name": "qwen2.5vl:3b",
+        "question": "Which equipment categories are visible in this wound-care supply tray image?",
+        "answer_type": "list",
+        "ground_truth": [
+            "bandage_roll",
+            "forceps",
+            "gauze_pad",
+            "medical_tape_roll",
+            "scissors"
+        ],
+        "model_answer": "The equipment categories visible in this wound-care supply tray image are:\n\n1. Bandages\n2. Scissors\n3. Tweezers",
+        "status": "success"
+    },
+    {
+        "question_id": "QL2-035",
+        "image_id": "F04_S03_V0",
+        "image_ids": [
+            "F04_S03_V0"
+        ],
+        "category": "object_identification",
+        "model_name": "qwen2.5vl:3b",
+        "question": "Which equipment categories are visible in this wound-care supply tray image?",
+        "answer_type": "list",
+        "ground_truth": [
+            "bandage_roll",
+            "forceps",
+            "gauze_pad",
+            "medical_tape_roll",
+            "scissors"
+        ],
+        "model_answer": "Sutures, bandages, scissors, tweezers",
+        "status": "success"
+    },
+    {
+        "question_id": "QL2-036",
+        "image_id": "F04_S03_V1",
+        "image_ids": [
+            "F04_S03_V1"
+        ],
+        "category": "object_identification",
+        "model_name": "qwen2.5vl:3b",
+        "question": "Which equipment categories are visible in this wound-care supply tray image?",
+        "answer_type": "list",
+        "ground_truth": [
+            "bandage_roll",
+            "forceps",
+            "gauze_pad",
+            "medical_tape_roll",
+            "scissors"
+        ],
+        "model_answer": "Bandages, scissors, and gauze.",
+        "status": "success"
+    },
+    {
+        "question_id": "QL2-037",
+        "image_id": "F04_S04_V0",
+        "image_ids": [
+            "F04_S04_V0"
+        ],
+        "category": "object_identification",
+        "model_name": "qwen2.5vl:3b",
+        "question": "Which equipment categories are visible in this wound-care supply tray image?",
+        "answer_type": "list",
+        "ground_truth": [
+            "bandage_roll",
+            "forceps",
+            "gauze_pad",
+            "medical_tape_roll",
+            "scissors"
+        ],
+        "model_answer": "Bandages, scissors, and tweezers.",
+        "status": "success"
+    },
+    {
+        "question_id": "QL2-038",
+        "image_id": "F04_S04_V1",
+        "image_ids": [
+            "F04_S04_V1"
+        ],
+        "category": "object_identification",
+        "model_name": "qwen2.5vl:3b",
+        "question": "Which equipment categories are visible in this wound-care supply tray image?",
+        "answer_type": "list",
+        "ground_truth": [
+            "bandage_roll",
+            "forceps",
+            "gauze_pad",
+            "medical_tape_roll",
+            "scissors"
+        ],
+        "model_answer": "Bandages, scissors, tweezers",
+        "status": "success"
+    },
+    {
+        "question_id": "QL2-039",
+        "image_id": "F04_S05_V0",
+        "image_ids": [
+            "F04_S05_V0"
+        ],
+        "category": "object_identification",
+        "model_name": "qwen2.5vl:3b",
+        "question": "Which equipment categories are visible in this wound-care supply tray image?",
+        "answer_type": "list",
+        "ground_truth": [
+            "bandage_roll",
+            "forceps",
+            "gauze_pad",
+            "medical_tape_roll",
+            "scissors"
+        ],
+        "model_answer": "The equipment categories visible in this wound-care supply tray image are:\n\n1. Gauze\n2. Bandage\n3. Scissors\n4. Forceps",
+        "status": "success"
+    },
+    {
+        "question_id": "QL2-040",
+        "image_id": "F04_S05_V1",
+        "image_ids": [
+            "F04_S05_V1"
+        ],
+        "category": "object_identification",
+        "model_name": "qwen2.5vl:3b",
+        "question": "Which equipment categories are visible in this wound-care supply tray image?",
+        "answer_type": "list",
+        "ground_truth": [
+            "bandage_roll",
+            "forceps",
+            "gauze_pad",
+            "medical_tape_roll",
+            "scissors"
+        ],
+        "model_answer": "Bandages, scissors, and gauze.",
+        "status": "success"
+    },
+    {
+        "question_id": "QL2-041",
+        "image_id": "F01_S01_V1",
+        "image_ids": [
+            "F01_S01_V1"
+        ],
+        "category": "object_counting",
+        "model_name": "qwen2.5vl:3b",
+        "question": "How many bandage roll objects are visible in the image?",
+        "answer_type": "count",
+        "ground_truth": 1,
+        "model_answer": "1",
+        "status": "success"
+    },
+    {
+        "question_id": "QL2-042",
+        "image_id": "F01_S01_V2",
+        "image_ids": [
+            "F01_S01_V2"
+        ],
+        "category": "object_counting",
+        "model_name": "qwen2.5vl:3b",
+        "question": "How many bandage roll objects are visible in the image?",
+        "answer_type": "count",
+        "ground_truth": 1,
+        "model_answer": "1",
+        "status": "success"
+    },
+    {
+        "question_id": "QL2-043",
+        "image_id": "F01_S02_V0",
+        "image_ids": [
+            "F01_S02_V0"
+        ],
+        "category": "object_counting",
+        "model_name": "qwen2.5vl:3b",
+        "question": "How many bandage roll objects are visible in the image?",
+        "answer_type": "count",
+        "ground_truth": 1,
+        "model_answer": "1",
+        "status": "success"
+    },
+    {
+        "question_id": "QL2-044",
+        "image_id": "F01_S02_V1",
+        "image_ids": [
+            "F01_S02_V1"
+        ],
+        "category": "object_counting",
+        "model_name": "qwen2.5vl:3b",
+        "question": "How many bandage roll objects are visible in the image?",
+        "answer_type": "count",
+        "ground_truth": 1,
+        "model_answer": "1",
+        "status": "success"
+    },
+    {
+        "question_id": "QL2-045",
+        "image_id": "F01_S03_V0",
+        "image_ids": [
+            "F01_S03_V0"
+        ],
+        "category": "object_counting",
+        "model_name": "qwen2.5vl:3b",
+        "question": "How many bandage roll objects are visible in the image?",
+        "answer_type": "count",
+        "ground_truth": 1,
+        "model_answer": "1",
+        "status": "success"
+    },
+    {
+        "question_id": "QL2-046",
+        "image_id": "F01_S03_V1",
+        "image_ids": [
+            "F01_S03_V1"
+        ],
+        "category": "object_counting",
+        "model_name": "qwen2.5vl:3b",
+        "question": "How many bandage roll objects are visible in the image?",
+        "answer_type": "count",
+        "ground_truth": 1,
+        "model_answer": "1",
+        "status": "success"
+    },
+    {
+        "question_id": "QL2-047",
+        "image_id": "F01_S04_V0",
+        "image_ids": [
+            "F01_S04_V0"
+        ],
+        "category": "object_counting",
+        "model_name": "qwen2.5vl:3b",
+        "question": "How many bandage roll objects are visible in the image?",
+        "answer_type": "count",
+        "ground_truth": 2,
+        "model_answer": "2",
+        "status": "success"
+    },
+    {
+        "question_id": "QL2-048",
+        "image_id": "F01_S04_V1",
+        "image_ids": [
+            "F01_S04_V1"
+        ],
+        "category": "object_counting",
+        "model_name": "qwen2.5vl:3b",
+        "question": "How many bandage roll objects are visible in the image?",
+        "answer_type": "count",
+        "ground_truth": 2,
+        "model_answer": "1",
+        "status": "success"
+    },
+    {
+        "question_id": "QL2-049",
+        "image_id": "F01_S05_V0",
+        "image_ids": [
+            "F01_S05_V0"
+        ],
+        "category": "object_counting",
+        "model_name": "qwen2.5vl:3b",
+        "question": "How many bandage roll objects are visible in the image?",
+        "answer_type": "count",
+        "ground_truth": 1,
+        "model_answer": "1",
+        "status": "success"
+    },
+    {
+        "question_id": "QL2-050",
+        "image_id": "F01_S05_V1",
+        "image_ids": [
+            "F01_S05_V1"
+        ],
+        "category": "object_counting",
+        "model_name": "qwen2.5vl:3b",
+        "question": "How many bandage roll objects are visible in the image?",
+        "answer_type": "count",
+        "ground_truth": 1,
+        "model_answer": "1",
+        "status": "success"
+    },
+    {
+        "question_id": "QL2-051",
+        "image_id": "F02_S01_V0",
+        "image_ids": [
+            "F02_S01_V0"
+        ],
+        "category": "object_counting",
+        "model_name": "qwen2.5vl:3b",
+        "question": "How many bandage roll objects are visible in the image?",
+        "answer_type": "count",
+        "ground_truth": 2,
+        "model_answer": "2",
+        "status": "success"
+    },
+    {
+        "question_id": "QL2-052",
+        "image_id": "F02_S01_V1",
+        "image_ids": [
+            "F02_S01_V1"
+        ],
+        "category": "object_counting",
+        "model_name": "qwen2.5vl:3b",
+        "question": "How many bandage roll objects are visible in the image?",
+        "answer_type": "count",
+        "ground_truth": 2,
+        "model_answer": "2",
+        "status": "success"
+    },
+    {
+        "question_id": "QL2-053",
+        "image_id": "F02_S02_V0",
+        "image_ids": [
+            "F02_S02_V0"
+        ],
+        "category": "object_counting",
+        "model_name": "qwen2.5vl:3b",
+        "question": "How many bandage roll objects are visible in the image?",
+        "answer_type": "count",
+        "ground_truth": 1,
+        "model_answer": "3",
+        "status": "success"
+    },
+    {
+        "question_id": "QL2-054",
+        "image_id": "F02_S02_V1",
+        "image_ids": [
+            "F02_S02_V1"
+        ],
+        "category": "object_counting",
+        "model_name": "qwen2.5vl:3b",
+        "question": "How many bandage roll objects are visible in the image?",
+        "answer_type": "count",
+        "ground_truth": 1,
+        "model_answer": "3",
+        "status": "success"
+    },
+    {
+        "question_id": "QL2-055",
+        "image_id": "F02_S03_V0",
+        "image_ids": [
+            "F02_S03_V0"
+        ],
+        "category": "object_counting",
+        "model_name": "qwen2.5vl:3b",
+        "question": "How many bandage roll objects are visible in the image?",
+        "answer_type": "count",
+        "ground_truth": 2,
+        "model_answer": "2",
+        "status": "success"
+    },
+    {
+        "question_id": "QL2-056",
+        "image_id": "F02_S03_V1",
+        "image_ids": [
+            "F02_S03_V1"
+        ],
+        "category": "object_counting",
+        "model_name": "qwen2.5vl:3b",
+        "question": "How many bandage roll objects are visible in the image?",
+        "answer_type": "count",
+        "ground_truth": 2,
+        "model_answer": "3",
+        "status": "success"
+    },
+    {
+        "question_id": "QL2-057",
+        "image_id": "F02_S04_V0",
+        "image_ids": [
+            "F02_S04_V0"
+        ],
+        "category": "object_counting",
+        "model_name": "qwen2.5vl:3b",
+        "question": "How many bandage roll objects are visible in the image?",
+        "answer_type": "count",
+        "ground_truth": 3,
+        "model_answer": "4",
+        "status": "success"
+    },
+    {
+        "question_id": "QL2-058",
+        "image_id": "F02_S04_V1",
+        "image_ids": [
+            "F02_S04_V1"
+        ],
+        "category": "object_counting",
+        "model_name": "qwen2.5vl:3b",
+        "question": "How many bandage roll objects are visible in the image?",
+        "answer_type": "count",
+        "ground_truth": 3,
+        "model_answer": "4",
+        "status": "success"
+    },
+    {
+        "question_id": "QL2-059",
+        "image_id": "F02_S05_V0",
+        "image_ids": [
+            "F02_S05_V0"
+        ],
+        "category": "object_counting",
+        "model_name": "qwen2.5vl:3b",
+        "question": "How many bandage roll objects are visible in the image?",
+        "answer_type": "count",
+        "ground_truth": 1,
+        "model_answer": "3",
+        "status": "success"
+    },
+    {
+        "question_id": "QL2-060",
+        "image_id": "F02_S05_V1",
+        "image_ids": [
+            "F02_S05_V1"
+        ],
+        "category": "object_counting",
+        "model_name": "qwen2.5vl:3b",
+        "question": "How many bandage roll objects are visible in the image?",
+        "answer_type": "count",
+        "ground_truth": 1,
+        "model_answer": "3",
+        "status": "success"
+    },
+    {
+        "question_id": "QL2-061",
+        "image_id": "F03_S01_V0",
+        "image_ids": [
+            "F03_S01_V0"
+        ],
+        "category": "object_counting",
+        "model_name": "qwen2.5vl:3b",
+        "question": "How many nebulizer cup objects are visible in the image?",
+        "answer_type": "count",
+        "ground_truth": 1,
+        "model_answer": "1",
+        "status": "success"
+    },
+    {
+        "question_id": "QL2-062",
+        "image_id": "F03_S01_V1",
+        "image_ids": [
+            "F03_S01_V1"
+        ],
+        "category": "object_counting",
+        "model_name": "qwen2.5vl:3b",
+        "question": "How many nebulizer cup objects are visible in the image?",
+        "answer_type": "count",
+        "ground_truth": 1,
+        "model_answer": "1",
+        "status": "success"
+    },
+    {
+        "question_id": "QL2-063",
+        "image_id": "F03_S02_V0",
+        "image_ids": [
+            "F03_S02_V0"
+        ],
+        "category": "object_counting",
+        "model_name": "qwen2.5vl:3b",
+        "question": "How many nebulizer cup objects are visible in the image?",
+        "answer_type": "count",
+        "ground_truth": 2,
+        "model_answer": "2",
+        "status": "success"
+    },
+    {
+        "question_id": "QL2-064",
+        "image_id": "F03_S02_V1",
+        "image_ids": [
+            "F03_S02_V1"
+        ],
+        "category": "object_counting",
+        "model_name": "qwen2.5vl:3b",
+        "question": "How many nebulizer cup objects are visible in the image?",
+        "answer_type": "count",
+        "ground_truth": 2,
+        "model_answer": "3",
+        "status": "success"
+    },
+    {
+        "question_id": "QL2-065",
+        "image_id": "F03_S03_V0",
+        "image_ids": [
+            "F03_S03_V0"
+        ],
+        "category": "object_counting",
+        "model_name": "qwen2.5vl:3b",
+        "question": "How many nebulizer cup objects are visible in the image?",
+        "answer_type": "count",
+        "ground_truth": 1,
+        "model_answer": "1",
+        "status": "success"
+    },
+    {
+        "question_id": "QL2-066",
+        "image_id": "F03_S03_V1",
+        "image_ids": [
+            "F03_S03_V1"
+        ],
+        "category": "object_counting",
+        "model_name": "qwen2.5vl:3b",
+        "question": "How many nebulizer cup objects are visible in the image?",
+        "answer_type": "count",
+        "ground_truth": 1,
+        "model_answer": "1",
+        "status": "success"
+    },
+    {
+        "question_id": "QL2-067",
+        "image_id": "F03_S04_V0",
+        "image_ids": [
+            "F03_S04_V0"
+        ],
+        "category": "object_counting",
+        "model_name": "qwen2.5vl:3b",
+        "question": "How many nebulizer cup objects are visible in the image?",
+        "answer_type": "count",
+        "ground_truth": 2,
+        "model_answer": "3",
+        "status": "success"
+    },
+    {
+        "question_id": "QL2-068",
+        "image_id": "F03_S04_V1",
+        "image_ids": [
+            "F03_S04_V1"
+        ],
+        "category": "object_counting",
+        "model_name": "qwen2.5vl:3b",
+        "question": "How many nebulizer cup objects are visible in the image?",
+        "answer_type": "count",
+        "ground_truth": 2,
+        "model_answer": "2",
+        "status": "success"
+    },
+    {
+        "question_id": "QL2-069",
+        "image_id": "F03_S05_V0",
+        "image_ids": [
+            "F03_S05_V0"
+        ],
+        "category": "object_counting",
+        "model_name": "qwen2.5vl:3b",
+        "question": "How many nebulizer cup objects are visible in the image?",
+        "answer_type": "count",
+        "ground_truth": 1,
+        "model_answer": "3",
+        "status": "success"
+    },
+    {
+        "question_id": "QL2-070",
+        "image_id": "F03_S05_V1",
+        "image_ids": [
+            "F03_S05_V1"
+        ],
+        "category": "object_counting",
+        "model_name": "qwen2.5vl:3b",
+        "question": "How many nebulizer cup objects are visible in the image?",
+        "answer_type": "count",
+        "ground_truth": 1,
+        "model_answer": "1",
+        "status": "success"
+    },
+    {
+        "question_id": "QL2-071",
+        "image_id": "F04_S01_V0",
+        "image_ids": [
+            "F04_S01_V0"
+        ],
+        "category": "object_counting",
+        "model_name": "qwen2.5vl:3b",
+        "question": "How many bandage roll objects are visible in the image?",
+        "answer_type": "count",
+        "ground_truth": 2,
+        "model_answer": "2",
+        "status": "success"
+    },
+    {
+        "question_id": "QL2-072",
+        "image_id": "F04_S01_V1",
+        "image_ids": [
+            "F04_S01_V1"
+        ],
+        "category": "object_counting",
+        "model_name": "qwen2.5vl:3b",
+        "question": "How many bandage roll objects are visible in the image?",
+        "answer_type": "count",
+        "ground_truth": 2,
+        "model_answer": "3",
+        "status": "success"
+    },
+    {
+        "question_id": "QL2-073",
+        "image_id": "F04_S02_V0",
+        "image_ids": [
+            "F04_S02_V0"
+        ],
+        "category": "object_counting",
+        "model_name": "qwen2.5vl:3b",
+        "question": "How many bandage roll objects are visible in the image?",
+        "answer_type": "count",
+        "ground_truth": 1,
+        "model_answer": "3",
+        "status": "success"
+    },
+    {
+        "question_id": "QL2-074",
+        "image_id": "F04_S02_V1",
+        "image_ids": [
+            "F04_S02_V1"
+        ],
+        "category": "object_counting",
+        "model_name": "qwen2.5vl:3b",
+        "question": "How many bandage roll objects are visible in the image?",
+        "answer_type": "count",
+        "ground_truth": 1,
+        "model_answer": "3",
+        "status": "success"
+    },
+    {
+        "question_id": "QL2-075",
+        "image_id": "F04_S03_V0",
+        "image_ids": [
+            "F04_S03_V0"
+        ],
+        "category": "object_counting",
+        "model_name": "qwen2.5vl:3b",
+        "question": "How many bandage roll objects are visible in the image?",
+        "answer_type": "count",
+        "ground_truth": 2,
+        "model_answer": "3",
+        "status": "success"
+    },
+    {
+        "question_id": "QL2-076",
+        "image_id": "F04_S03_V1",
+        "image_ids": [
+            "F04_S03_V1"
+        ],
+        "category": "object_counting",
+        "model_name": "qwen2.5vl:3b",
+        "question": "How many bandage roll objects are visible in the image?",
+        "answer_type": "count",
+        "ground_truth": 2,
+        "model_answer": "4",
+        "status": "success"
+    },
+    {
+        "question_id": "QL2-077",
+        "image_id": "F04_S04_V0",
+        "image_ids": [
+            "F04_S04_V0"
+        ],
+        "category": "object_counting",
+        "model_name": "qwen2.5vl:3b",
+        "question": "How many bandage roll objects are visible in the image?",
+        "answer_type": "count",
+        "ground_truth": 2,
+        "model_answer": "3",
+        "status": "success"
+    },
+    {
+        "question_id": "QL2-078",
+        "image_id": "F04_S04_V1",
+        "image_ids": [
+            "F04_S04_V1"
+        ],
+        "category": "object_counting",
+        "model_name": "qwen2.5vl:3b",
+        "question": "How many bandage roll objects are visible in the image?",
+        "answer_type": "count",
+        "ground_truth": 2,
+        "model_answer": "4",
+        "status": "success"
+    },
+    {
+        "question_id": "QL2-079",
+        "image_id": "F04_S05_V0",
+        "image_ids": [
+            "F04_S05_V0"
+        ],
+        "category": "object_counting",
+        "model_name": "qwen2.5vl:3b",
+        "question": "How many bandage roll objects are visible in the image?",
+        "answer_type": "count",
+        "ground_truth": 2,
+        "model_answer": "3",
+        "status": "success"
+    },
+    {
+        "question_id": "QL2-080",
+        "image_id": "F04_S05_V1",
+        "image_ids": [
+            "F04_S05_V1"
+        ],
+        "category": "object_counting",
+        "model_name": "qwen2.5vl:3b",
+        "question": "How many bandage roll objects are visible in the image?",
+        "answer_type": "count",
+        "ground_truth": 2,
+        "model_answer": "2",
+        "status": "success"
+    },
+    {
+        "question_id": "QL2-081",
+        "image_id": "F01_S01_V1",
+        "image_ids": [
+            "F01_S01_V1"
+        ],
+        "category": "object_counting",
+        "model_name": "qwen2.5vl:3b",
+        "question": "Count the visible gloves objects in the image.",
+        "answer_type": "count",
+        "ground_truth": 1,
+        "model_answer": "2",
+        "status": "success"
+    },
+    {
+        "question_id": "QL2-082",
+        "image_id": "F01_S01_V2",
+        "image_ids": [
+            "F01_S01_V2"
+        ],
+        "category": "object_counting",
+        "model_name": "qwen2.5vl:3b",
+        "question": "Count the visible gloves objects in the image.",
+        "answer_type": "count",
+        "ground_truth": 1,
+        "model_answer": "2",
+        "status": "success"
+    },
+    {
+        "question_id": "QL2-083",
+        "image_id": "F01_S02_V0",
+        "image_ids": [
+            "F01_S02_V0"
+        ],
+        "category": "object_counting",
+        "model_name": "qwen2.5vl:3b",
+        "question": "Count the visible gloves objects in the image.",
+        "answer_type": "count",
+        "ground_truth": 1,
+        "model_answer": "2",
+        "status": "success"
+    },
+    {
+        "question_id": "QL2-084",
+        "image_id": "F01_S02_V1",
+        "image_ids": [
+            "F01_S02_V1"
+        ],
+        "category": "object_counting",
+        "model_name": "qwen2.5vl:3b",
+        "question": "Count the visible gloves objects in the image.",
+        "answer_type": "count",
+        "ground_truth": 1,
+        "model_answer": "2",
+        "status": "success"
+    },
+    {
+        "question_id": "QL2-085",
+        "image_id": "F01_S03_V0",
+        "image_ids": [
+            "F01_S03_V0"
+        ],
+        "category": "object_counting",
+        "model_name": "qwen2.5vl:3b",
+        "question": "Count the visible gloves objects in the image.",
+        "answer_type": "count",
+        "ground_truth": 1,
+        "model_answer": "2",
+        "status": "success"
+    },
+    {
+        "question_id": "QL2-086",
+        "image_id": "F01_S03_V1",
+        "image_ids": [
+            "F01_S03_V1"
+        ],
+        "category": "object_counting",
+        "model_name": "qwen2.5vl:3b",
+        "question": "Count the visible gloves objects in the image.",
+        "answer_type": "count",
+        "ground_truth": 1,
+        "model_answer": "1",
+        "status": "success"
+    },
+    {
+        "question_id": "QL2-087",
+        "image_id": "F01_S04_V0",
+        "image_ids": [
+            "F01_S04_V0"
+        ],
+        "category": "object_counting",
+        "model_name": "qwen2.5vl:3b",
+        "question": "Count the visible gloves objects in the image.",
+        "answer_type": "count",
+        "ground_truth": 1,
+        "model_answer": "2",
+        "status": "success"
+    },
+    {
+        "question_id": "QL2-088",
+        "image_id": "F01_S04_V1",
+        "image_ids": [
+            "F01_S04_V1"
+        ],
+        "category": "object_counting",
+        "model_name": "qwen2.5vl:3b",
+        "question": "Count the visible gloves objects in the image.",
+        "answer_type": "count",
+        "ground_truth": 1,
+        "model_answer": "2",
+        "status": "success"
+    },
+    {
+        "question_id": "QL2-089",
+        "image_id": "F01_S05_V0",
+        "image_ids": [
+            "F01_S05_V0"
+        ],
+        "category": "object_counting",
+        "model_name": "qwen2.5vl:3b",
+        "question": "Count the visible gloves objects in the image.",
+        "answer_type": "count",
+        "ground_truth": 1,
+        "model_answer": "1",
+        "status": "success"
+    },
+    {
+        "question_id": "QL2-090",
+        "image_id": "F01_S05_V1",
+        "image_ids": [
+            "F01_S05_V1"
+        ],
+        "category": "object_counting",
+        "model_name": "qwen2.5vl:3b",
+        "question": "Count the visible gloves objects in the image.",
+        "answer_type": "count",
+        "ground_truth": 1,
+        "model_answer": "2",
+        "status": "success"
+    },
+    {
+        "question_id": "QL2-091",
+        "image_id": "F01_S01_V1",
+        "image_ids": [
+            "F01_S01_V1"
+        ],
+        "category": "presence_absence",
+        "model_name": "qwen2.5vl:3b",
+        "question": "Is at least one bandage roll visible in this emergency crash cart image?",
+        "answer_type": "boolean",
+        "ground_truth": true,
+        "model_answer": "Yes",
+        "status": "success"
+    },
+    {
+        "question_id": "QL2-092",
+        "image_id": "F01_S01_V2",
+        "image_ids": [
+            "F01_S01_V2"
+        ],
+        "category": "presence_absence",
+        "model_name": "qwen2.5vl:3b",
+        "question": "Is at least one bandage roll visible in this emergency crash cart image?",
+        "answer_type": "boolean",
+        "ground_truth": true,
+        "model_answer": "Yes",
+        "status": "success"
+    },
+    {
+        "question_id": "QL2-093",
+        "image_id": "F01_S02_V0",
+        "image_ids": [
+            "F01_S02_V0"
+        ],
+        "category": "presence_absence",
+        "model_name": "qwen2.5vl:3b",
+        "question": "Is at least one bandage roll visible in this emergency crash cart image?",
+        "answer_type": "boolean",
+        "ground_truth": true,
+        "model_answer": "Yes",
+        "status": "success"
+    },
+    {
+        "question_id": "QL2-094",
+        "image_id": "F01_S02_V1",
+        "image_ids": [
+            "F01_S02_V1"
+        ],
+        "category": "presence_absence",
+        "model_name": "qwen2.5vl:3b",
+        "question": "Is at least one bandage roll visible in this emergency crash cart image?",
+        "answer_type": "boolean",
+        "ground_truth": true,
+        "model_answer": "Yes",
+        "status": "success"
+    },
+    {
+        "question_id": "QL2-095",
+        "image_id": "F01_S03_V0",
+        "image_ids": [
+            "F01_S03_V0"
+        ],
+        "category": "presence_absence",
+        "model_name": "qwen2.5vl:3b",
+        "question": "Is at least one bandage roll visible in this emergency crash cart image?",
+        "answer_type": "boolean",
+        "ground_truth": true,
+        "model_answer": "Yes",
+        "status": "success"
+    },
+    {
+        "question_id": "QL2-096",
+        "image_id": "F01_S03_V1",
+        "image_ids": [
+            "F01_S03_V1"
+        ],
+        "category": "presence_absence",
+        "model_name": "qwen2.5vl:3b",
+        "question": "Is at least one bandage roll visible in this emergency crash cart image?",
+        "answer_type": "boolean",
+        "ground_truth": true,
+        "model_answer": "Yes",
+        "status": "success"
+    },
+    {
+        "question_id": "QL2-097",
+        "image_id": "F01_S04_V0",
+        "image_ids": [
+            "F01_S04_V0"
+        ],
+        "category": "presence_absence",
+        "model_name": "qwen2.5vl:3b",
+        "question": "Is at least one bandage roll visible in this emergency crash cart image?",
+        "answer_type": "boolean",
+        "ground_truth": true,
+        "model_answer": "Yes",
+        "status": "success"
+    },
+    {
+        "question_id": "QL2-098",
+        "image_id": "F01_S04_V1",
+        "image_ids": [
+            "F01_S04_V1"
+        ],
+        "category": "presence_absence",
+        "model_name": "qwen2.5vl:3b",
+        "question": "Is at least one bandage roll visible in this emergency crash cart image?",
+        "answer_type": "boolean",
+        "ground_truth": true,
+        "model_answer": "Yes",
+        "status": "success"
+    },
+    {
+        "question_id": "QL2-099",
+        "image_id": "F01_S05_V0",
+        "image_ids": [
+            "F01_S05_V0"
+        ],
+        "category": "presence_absence",
+        "model_name": "qwen2.5vl:3b",
+        "question": "Is at least one bandage roll visible in this emergency crash cart image?",
+        "answer_type": "boolean",
+        "ground_truth": true,
+        "model_answer": "Yes",
+        "status": "success"
+    },
+    {
+        "question_id": "QL2-100",
+        "image_id": "F01_S05_V1",
+        "image_ids": [
+            "F01_S05_V1"
+        ],
+        "category": "presence_absence",
+        "model_name": "qwen2.5vl:3b",
+        "question": "Is at least one bandage roll visible in this emergency crash cart image?",
+        "answer_type": "boolean",
+        "ground_truth": true,
+        "model_answer": "Yes",
+        "status": "success"
+    },
+    {
+        "question_id": "QL2-101",
+        "image_id": "F02_S01_V0",
+        "image_ids": [
+            "F02_S01_V0"
+        ],
+        "category": "presence_absence",
+        "model_name": "qwen2.5vl:3b",
+        "question": "Is at least one bandage roll visible in this medical supply shelf image?",
+        "answer_type": "boolean",
+        "ground_truth": true,
+        "model_answer": "Yes",
+        "status": "success"
+    },
+    {
+        "question_id": "QL2-102",
+        "image_id": "F02_S01_V1",
+        "image_ids": [
+            "F02_S01_V1"
+        ],
+        "category": "presence_absence",
+        "model_name": "qwen2.5vl:3b",
+        "question": "Is at least one bandage roll visible in this medical supply shelf image?",
+        "answer_type": "boolean",
+        "ground_truth": true,
+        "model_answer": "Yes",
+        "status": "success"
+    },
+    {
+        "question_id": "QL2-103",
+        "image_id": "F02_S02_V0",
+        "image_ids": [
+            "F02_S02_V0"
+        ],
+        "category": "presence_absence",
+        "model_name": "qwen2.5vl:3b",
+        "question": "Is at least one bandage roll visible in this medical supply shelf image?",
+        "answer_type": "boolean",
+        "ground_truth": true,
+        "model_answer": "Yes",
+        "status": "success"
+    },
+    {
+        "question_id": "QL2-104",
+        "image_id": "F02_S02_V1",
+        "image_ids": [
+            "F02_S02_V1"
+        ],
+        "category": "presence_absence",
+        "model_name": "qwen2.5vl:3b",
+        "question": "Is at least one bandage roll visible in this medical supply shelf image?",
+        "answer_type": "boolean",
+        "ground_truth": true,
+        "model_answer": "Yes",
+        "status": "success"
+    },
+    {
+        "question_id": "QL2-105",
+        "image_id": "F02_S03_V0",
+        "image_ids": [
+            "F02_S03_V0"
+        ],
+        "category": "presence_absence",
+        "model_name": "qwen2.5vl:3b",
+        "question": "Is at least one bandage roll visible in this medical supply shelf image?",
+        "answer_type": "boolean",
+        "ground_truth": true,
+        "model_answer": "Yes",
+        "status": "success"
+    },
+    {
+        "question_id": "QL2-106",
+        "image_id": "F02_S03_V1",
+        "image_ids": [
+            "F02_S03_V1"
+        ],
+        "category": "presence_absence",
+        "model_name": "qwen2.5vl:3b",
+        "question": "Is at least one bandage roll visible in this medical supply shelf image?",
+        "answer_type": "boolean",
+        "ground_truth": true,
+        "model_answer": "Yes",
+        "status": "success"
+    },
+    {
+        "question_id": "QL2-107",
+        "image_id": "F02_S04_V0",
+        "image_ids": [
+            "F02_S04_V0"
+        ],
+        "category": "presence_absence",
+        "model_name": "qwen2.5vl:3b",
+        "question": "Is at least one bandage roll visible in this medical supply shelf image?",
+        "answer_type": "boolean",
+        "ground_truth": true,
+        "model_answer": "Yes",
+        "status": "success"
+    },
+    {
+        "question_id": "QL2-108",
+        "image_id": "F02_S04_V1",
+        "image_ids": [
+            "F02_S04_V1"
+        ],
+        "category": "presence_absence",
+        "model_name": "qwen2.5vl:3b",
+        "question": "Is at least one bandage roll visible in this medical supply shelf image?",
+        "answer_type": "boolean",
+        "ground_truth": true,
+        "model_answer": "Yes",
+        "status": "success"
+    },
+    {
+        "question_id": "QL2-109",
+        "image_id": "F02_S05_V0",
+        "image_ids": [
+            "F02_S05_V0"
+        ],
+        "category": "presence_absence",
+        "model_name": "qwen2.5vl:3b",
+        "question": "Is at least one bandage roll visible in this medical supply shelf image?",
+        "answer_type": "boolean",
+        "ground_truth": true,
+        "model_answer": "Yes",
+        "status": "success"
+    },
+    {
+        "question_id": "QL2-110",
+        "image_id": "F02_S05_V1",
+        "image_ids": [
+            "F02_S05_V1"
+        ],
+        "category": "presence_absence",
+        "model_name": "qwen2.5vl:3b",
+        "question": "Is at least one bandage roll visible in this medical supply shelf image?",
+        "answer_type": "boolean",
+        "ground_truth": true,
+        "model_answer": "Yes",
+        "status": "success"
+    },
+    {
+        "question_id": "QL2-111",
+        "image_id": "F03_S01_V0",
+        "image_ids": [
+            "F03_S01_V0"
+        ],
+        "category": "presence_absence",
+        "model_name": "qwen2.5vl:3b",
+        "question": "Is at least one nebulizer cup visible in this respiratory equipment station image?",
+        "answer_type": "boolean",
+        "ground_truth": true,
+        "model_answer": "Yes",
+        "status": "success"
+    },
+    {
+        "question_id": "QL2-112",
+        "image_id": "F03_S01_V1",
+        "image_ids": [
+            "F03_S01_V1"
+        ],
+        "category": "presence_absence",
+        "model_name": "qwen2.5vl:3b",
+        "question": "Is at least one nebulizer cup visible in this respiratory equipment station image?",
+        "answer_type": "boolean",
+        "ground_truth": true,
+        "model_answer": "Yes",
+        "status": "success"
+    },
+    {
+        "question_id": "QL2-113",
+        "image_id": "F03_S02_V0",
+        "image_ids": [
+            "F03_S02_V0"
+        ],
+        "category": "presence_absence",
+        "model_name": "qwen2.5vl:3b",
+        "question": "Is at least one nebulizer cup visible in this respiratory equipment station image?",
+        "answer_type": "boolean",
+        "ground_truth": true,
+        "model_answer": "Yes",
+        "status": "success"
+    },
+    {
+        "question_id": "QL2-114",
+        "image_id": "F03_S02_V1",
+        "image_ids": [
+            "F03_S02_V1"
+        ],
+        "category": "presence_absence",
+        "model_name": "qwen2.5vl:3b",
+        "question": "Is at least one nebulizer cup visible in this respiratory equipment station image?",
+        "answer_type": "boolean",
+        "ground_truth": true,
+        "model_answer": "Yes",
+        "status": "success"
+    },
+    {
+        "question_id": "QL2-115",
+        "image_id": "F03_S03_V0",
+        "image_ids": [
+            "F03_S03_V0"
+        ],
+        "category": "presence_absence",
+        "model_name": "qwen2.5vl:3b",
+        "question": "Is at least one nebulizer cup visible in this respiratory equipment station image?",
+        "answer_type": "boolean",
+        "ground_truth": true,
+        "model_answer": "Yes",
+        "status": "success"
+    },
+    {
+        "question_id": "QL2-116",
+        "image_id": "F03_S03_V1",
+        "image_ids": [
+            "F03_S03_V1"
+        ],
+        "category": "presence_absence",
+        "model_name": "qwen2.5vl:3b",
+        "question": "Is at least one nebulizer cup visible in this respiratory equipment station image?",
+        "answer_type": "boolean",
+        "ground_truth": true,
+        "model_answer": "Yes",
+        "status": "success"
+    },
+    {
+        "question_id": "QL2-117",
+        "image_id": "F03_S04_V0",
+        "image_ids": [
+            "F03_S04_V0"
+        ],
+        "category": "presence_absence",
+        "model_name": "qwen2.5vl:3b",
+        "question": "Is at least one nebulizer cup visible in this respiratory equipment station image?",
+        "answer_type": "boolean",
+        "ground_truth": true,
+        "model_answer": "Yes",
+        "status": "success"
+    },
+    {
+        "question_id": "QL2-118",
+        "image_id": "F03_S04_V1",
+        "image_ids": [
+            "F03_S04_V1"
+        ],
+        "category": "presence_absence",
+        "model_name": "qwen2.5vl:3b",
+        "question": "Is at least one nebulizer cup visible in this respiratory equipment station image?",
+        "answer_type": "boolean",
+        "ground_truth": true,
+        "model_answer": "Yes",
+        "status": "success"
+    },
+    {
+        "question_id": "QL2-119",
+        "image_id": "F03_S05_V0",
+        "image_ids": [
+            "F03_S05_V0"
+        ],
+        "category": "presence_absence",
+        "model_name": "qwen2.5vl:3b",
+        "question": "Is at least one nebulizer cup visible in this respiratory equipment station image?",
+        "answer_type": "boolean",
+        "ground_truth": true,
+        "model_answer": "Yes",
+        "status": "success"
+    },
+    {
+        "question_id": "QL2-120",
+        "image_id": "F03_S05_V1",
+        "image_ids": [
+            "F03_S05_V1"
+        ],
+        "category": "presence_absence",
+        "model_name": "qwen2.5vl:3b",
+        "question": "Is at least one nebulizer cup visible in this respiratory equipment station image?",
+        "answer_type": "boolean",
+        "ground_truth": true,
+        "model_answer": "Yes",
+        "status": "success"
+    },
+    {
+        "question_id": "QL2-121",
+        "image_id": "F04_S01_V0",
+        "image_ids": [
+            "F04_S01_V0"
+        ],
+        "category": "presence_absence",
+        "model_name": "qwen2.5vl:3b",
+        "question": "Is at least one bandage roll visible in this wound-care supply tray image?",
+        "answer_type": "boolean",
+        "ground_truth": true,
+        "model_answer": "Yes",
+        "status": "success"
+    },
+    {
+        "question_id": "QL2-122",
+        "image_id": "F04_S01_V1",
+        "image_ids": [
+            "F04_S01_V1"
+        ],
+        "category": "presence_absence",
+        "model_name": "qwen2.5vl:3b",
+        "question": "Is at least one bandage roll visible in this wound-care supply tray image?",
+        "answer_type": "boolean",
+        "ground_truth": true,
+        "model_answer": "Yes",
+        "status": "success"
+    },
+    {
+        "question_id": "QL2-123",
+        "image_id": "F04_S02_V0",
+        "image_ids": [
+            "F04_S02_V0"
+        ],
+        "category": "presence_absence",
+        "model_name": "qwen2.5vl:3b",
+        "question": "Is at least one bandage roll visible in this wound-care supply tray image?",
+        "answer_type": "boolean",
+        "ground_truth": true,
+        "model_answer": "Yes",
+        "status": "success"
+    },
+    {
+        "question_id": "QL2-124",
+        "image_id": "F04_S02_V1",
+        "image_ids": [
+            "F04_S02_V1"
+        ],
+        "category": "presence_absence",
+        "model_name": "qwen2.5vl:3b",
+        "question": "Is at least one bandage roll visible in this wound-care supply tray image?",
+        "answer_type": "boolean",
+        "ground_truth": true,
+        "model_answer": "Yes",
+        "status": "success"
+    },
+    {
+        "question_id": "QL2-125",
+        "image_id": "F04_S03_V0",
+        "image_ids": [
+            "F04_S03_V0"
+        ],
+        "category": "presence_absence",
+        "model_name": "qwen2.5vl:3b",
+        "question": "Is at least one bandage roll visible in this wound-care supply tray image?",
+        "answer_type": "boolean",
+        "ground_truth": true,
+        "model_answer": "Yes",
+        "status": "success"
+    },
+    {
+        "question_id": "QL2-126",
+        "image_id": "F04_S03_V1",
+        "image_ids": [
+            "F04_S03_V1"
+        ],
+        "category": "presence_absence",
+        "model_name": "qwen2.5vl:3b",
+        "question": "Is at least one bandage roll visible in this wound-care supply tray image?",
+        "answer_type": "boolean",
+        "ground_truth": true,
+        "model_answer": "Yes",
+        "status": "success"
+    },
+    {
+        "question_id": "QL2-127",
+        "image_id": "F04_S04_V0",
+        "image_ids": [
+            "F04_S04_V0"
+        ],
+        "category": "presence_absence",
+        "model_name": "qwen2.5vl:3b",
+        "question": "Is at least one bandage roll visible in this wound-care supply tray image?",
+        "answer_type": "boolean",
+        "ground_truth": true,
+        "model_answer": "Yes",
+        "status": "success"
+    },
+    {
+        "question_id": "QL2-128",
+        "image_id": "F04_S04_V1",
+        "image_ids": [
+            "F04_S04_V1"
+        ],
+        "category": "presence_absence",
+        "model_name": "qwen2.5vl:3b",
+        "question": "Is at least one bandage roll visible in this wound-care supply tray image?",
+        "answer_type": "boolean",
+        "ground_truth": true,
+        "model_answer": "Yes",
+        "status": "success"
+    },
+    {
+        "question_id": "QL2-129",
+        "image_id": "F04_S05_V0",
+        "image_ids": [
+            "F04_S05_V0"
+        ],
+        "category": "presence_absence",
+        "model_name": "qwen2.5vl:3b",
+        "question": "Is at least one bandage roll visible in this wound-care supply tray image?",
+        "answer_type": "boolean",
+        "ground_truth": true,
+        "model_answer": "Yes",
+        "status": "success"
+    },
+    {
+        "question_id": "QL2-130",
+        "image_id": "F04_S05_V1",
+        "image_ids": [
+            "F04_S05_V1"
+        ],
+        "category": "presence_absence",
+        "model_name": "qwen2.5vl:3b",
+        "question": "Is at least one bandage roll visible in this wound-care supply tray image?",
+        "answer_type": "boolean",
+        "ground_truth": true,
+        "model_answer": "Yes",
+        "status": "success"
+    },
+    {
+        "question_id": "QL2-131",
+        "image_id": "F01_S01_V1",
+        "image_ids": [
+            "F01_S01_V1"
+        ],
+        "category": "spatial_reasoning",
+        "model_name": "qwen2.5vl:3b",
+        "question": "Which region of the image contains the oxygen mask object closest to the upper-left corner?",
+        "answer_type": "position",
+        "ground_truth": "middle_left",
+        "model_answer": "The oxygen mask object closest to the upper-left corner is in the region of the image that contains the oxygen mask on the tray in the foreground.",
+        "status": "success"
+    },
+    {
+        "question_id": "QL2-132",
+        "image_id": "F01_S01_V2",
+        "image_ids": [
+            "F01_S01_V2"
+        ],
+        "category": "spatial_reasoning",
+        "model_name": "qwen2.5vl:3b",
+        "question": "Which region of the image contains the oxygen mask object closest to the upper-left corner?",
+        "answer_type": "position",
+        "ground_truth": "middle_left",
+        "model_answer": "The oxygen mask object closest to the upper-left corner is in the region containing the three clear plastic objects on the tray.",
+        "status": "success"
+    },
+    {
+        "question_id": "QL2-133",
+        "image_id": "F01_S02_V0",
+        "image_ids": [
+            "F01_S02_V0"
+        ],
+        "category": "spatial_reasoning",
+        "model_name": "qwen2.5vl:3b",
+        "question": "Which region of the image contains the oxygen mask object closest to the upper-left corner?",
+        "answer_type": "position",
+        "ground_truth": "middle_left",
+        "model_answer": "The oxygen mask object closest to the upper-left corner is in the region of the image that contains the tray with medical supplies.",
+        "status": "success"
+    },
+    {
+        "question_id": "QL2-134",
+        "image_id": "F01_S02_V1",
+        "image_ids": [
+            "F01_S02_V1"
+        ],
+        "category": "spatial_reasoning",
+        "model_name": "qwen2.5vl:3b",
+        "question": "Which region of the image contains the oxygen mask object closest to the upper-left corner?",
+        "answer_type": "position",
+        "ground_truth": "middle_center",
+        "model_answer": "The oxygen mask object closest to the upper-left corner is in the middle of the image.",
+        "status": "success"
+    },
+    {
+        "question_id": "QL2-135",
+        "image_id": "F01_S03_V0",
+        "image_ids": [
+            "F01_S03_V0"
+        ],
+        "category": "spatial_reasoning",
+        "model_name": "qwen2.5vl:3b",
+        "question": "Which region of the image contains the oxygen mask object closest to the upper-left corner?",
+        "answer_type": "position",
+        "ground_truth": "middle_left",
+        "model_answer": "The oxygen mask object closest to the upper-left corner is located in the middle of the image.",
+        "status": "success"
+    },
+    {
+        "question_id": "QL2-136",
+        "image_id": "F01_S03_V1",
+        "image_ids": [
+            "F01_S03_V1"
+        ],
+        "category": "spatial_reasoning",
+        "model_name": "qwen2.5vl:3b",
+        "question": "Which region of the image contains the oxygen mask object closest to the upper-left corner?",
+        "answer_type": "position",
+        "ground_truth": "middle_left",
+        "model_answer": "The oxygen mask object closest to the upper-left corner is in the middle of the image.",
+        "status": "success"
+    },
+    {
+        "question_id": "QL2-137",
+        "image_id": "F01_S04_V0",
+        "image_ids": [
+            "F01_S04_V0"
+        ],
+        "category": "spatial_reasoning",
+        "model_name": "qwen2.5vl:3b",
+        "question": "Which region of the image contains the oxygen mask object closest to the upper-left corner?",
+        "answer_type": "position",
+        "ground_truth": "middle_left",
+        "model_answer": "The oxygen mask is located in the upper-left corner of the image.",
+        "status": "success"
+    },
+    {
+        "question_id": "QL2-138",
+        "image_id": "F01_S04_V1",
+        "image_ids": [
+            "F01_S04_V1"
+        ],
+        "category": "spatial_reasoning",
+        "model_name": "qwen2.5vl:3b",
+        "question": "Which region of the image contains the oxygen mask object closest to the upper-left corner?",
+        "answer_type": "position",
+        "ground_truth": "middle_center",
+        "model_answer": "The oxygen mask is located in the upper-left corner of the image.",
+        "status": "success"
+    },
+    {
+        "question_id": "QL2-139",
+        "image_id": "F01_S05_V0",
+        "image_ids": [
+            "F01_S05_V0"
+        ],
+        "category": "spatial_reasoning",
+        "model_name": "qwen2.5vl:3b",
+        "question": "Which region of the image contains the oxygen mask object closest to the upper-left corner?",
+        "answer_type": "position",
+        "ground_truth": "middle_left",
+        "model_answer": "The oxygen mask object closest to the upper-left corner is located in the middle of the image.",
+        "status": "success"
+    },
+    {
+        "question_id": "QL2-140",
+        "image_id": "F01_S05_V1",
+        "image_ids": [
+            "F01_S05_V1"
+        ],
+        "category": "spatial_reasoning",
+        "model_name": "qwen2.5vl:3b",
+        "question": "Which region of the image contains the oxygen mask object closest to the upper-left corner?",
+        "answer_type": "position",
+        "ground_truth": "middle_left",
+        "model_answer": "The oxygen mask object closest to the upper-left corner is in the middle of the image.",
+        "status": "success"
+    },
+    {
+        "question_id": "QL2-141",
+        "image_id": "F02_S01_V0",
+        "image_ids": [
+            "F02_S01_V0"
+        ],
+        "category": "spatial_reasoning",
+        "model_name": "qwen2.5vl:3b",
+        "question": "Which region of the image contains the gauze pack object closest to the upper-left corner?",
+        "answer_type": "position",
+        "ground_truth": "middle_left",
+        "model_answer": "The gauze pack object closest to the upper-left corner is in the middle of the image.",
+        "status": "success"
+    },
+    {
+        "question_id": "QL2-142",
+        "image_id": "F02_S01_V1",
+        "image_ids": [
+            "F02_S01_V1"
+        ],
+        "category": "spatial_reasoning",
+        "model_name": "qwen2.5vl:3b",
+        "question": "Which region of the image contains the gauze pack object closest to the upper-left corner?",
+        "answer_type": "position",
+        "ground_truth": "middle_left",
+        "model_answer": "The gauze pack object closest to the upper-left corner is located in the lower-left region of the image.",
+        "status": "success"
+    },
+    {
+        "question_id": "QL2-143",
+        "image_id": "F02_S02_V0",
+        "image_ids": [
+            "F02_S02_V0"
+        ],
+        "category": "spatial_reasoning",
+        "model_name": "qwen2.5vl:3b",
+        "question": "Which region of the image contains the gauze pack object closest to the upper-left corner?",
+        "answer_type": "position",
+        "ground_truth": "middle_left",
+        "model_answer": "The gauze pack object closest to the upper-left corner is located in the middle of the image.",
+        "status": "success"
+    },
+    {
+        "question_id": "QL2-144",
+        "image_id": "F02_S02_V1",
+        "image_ids": [
+            "F02_S02_V1"
+        ],
+        "category": "spatial_reasoning",
+        "model_name": "qwen2.5vl:3b",
+        "question": "Which region of the image contains the gauze pack object closest to the upper-left corner?",
+        "answer_type": "position",
+        "ground_truth": "middle_left",
+        "model_answer": "The gauze pack object closest to the upper-left corner is located in the upper-left corner of the image.",
+        "status": "success"
+    },
+    {
+        "question_id": "QL2-145",
+        "image_id": "F02_S03_V0",
+        "image_ids": [
+            "F02_S03_V0"
+        ],
+        "category": "spatial_reasoning",
+        "model_name": "qwen2.5vl:3b",
+        "question": "Which region of the image contains the gauze pack object closest to the upper-left corner?",
+        "answer_type": "position",
+        "ground_truth": "middle_left",
+        "model_answer": "The gauze pack object closest to the upper-left corner is located in the middle section of the image.",
+        "status": "success"
+    },
+    {
+        "question_id": "QL2-146",
+        "image_id": "F02_S03_V1",
+        "image_ids": [
+            "F02_S03_V1"
+        ],
+        "category": "spatial_reasoning",
+        "model_name": "qwen2.5vl:3b",
+        "question": "Which region of the image contains the gauze pack object closest to the upper-left corner?",
+        "answer_type": "position",
+        "ground_truth": "middle_left",
+        "model_answer": "The gauze pack object closest to the upper-left corner is located in the middle of the image.",
+        "status": "success"
+    },
+    {
+        "question_id": "QL2-147",
+        "image_id": "F02_S04_V0",
+        "image_ids": [
+            "F02_S04_V0"
+        ],
+        "category": "spatial_reasoning",
+        "model_name": "qwen2.5vl:3b",
+        "question": "Which region of the image contains the gauze pack object closest to the upper-left corner?",
+        "answer_type": "position",
+        "ground_truth": "middle_left",
+        "model_answer": "The gauze pack object closest to the upper-left corner is located in the middle section of the image.",
+        "status": "success"
+    },
+    {
+        "question_id": "QL2-148",
+        "image_id": "F02_S04_V1",
+        "image_ids": [
+            "F02_S04_V1"
+        ],
+        "category": "spatial_reasoning",
+        "model_name": "qwen2.5vl:3b",
+        "question": "Which region of the image contains the gauze pack object closest to the upper-left corner?",
+        "answer_type": "position",
+        "ground_truth": "upper_left",
+        "model_answer": "The gauze pack object closest to the upper-left corner is located on the top shelf, to the left of the two white bandages.",
+        "status": "success"
+    },
+    {
+        "question_id": "QL2-149",
+        "image_id": "F02_S05_V0",
+        "image_ids": [
+            "F02_S05_V0"
+        ],
+        "category": "spatial_reasoning",
+        "model_name": "qwen2.5vl:3b",
+        "question": "Which region of the image contains the gauze pack object closest to the upper-left corner?",
+        "answer_type": "position",
+        "ground_truth": "middle_left",
+        "model_answer": "The gauze pack object closest to the upper-left corner is located in the lower-left corner of the image.",
+        "status": "success"
+    },
+    {
+        "question_id": "QL2-150",
+        "image_id": "F02_S05_V1",
+        "image_ids": [
+            "F02_S05_V1"
+        ],
+        "category": "spatial_reasoning",
+        "model_name": "qwen2.5vl:3b",
+        "question": "Which region of the image contains the gauze pack object closest to the upper-left corner?",
+        "answer_type": "position",
+        "ground_truth": "middle_left",
+        "model_answer": "The gauze pack object closest to the upper-left corner is located in the lower-left portion of the image.",
+        "status": "success"
+    },
+    {
+        "question_id": "QL2-151",
+        "image_id": "F03_S01_V0",
+        "image_ids": [
+            "F03_S01_V0"
+        ],
+        "category": "spatial_reasoning",
+        "model_name": "qwen2.5vl:3b",
+        "question": "Which region of the image contains the oxygen mask object closest to the upper-left corner?",
+        "answer_type": "position",
+        "ground_truth": "middle_left",
+        "model_answer": "The oxygen mask object closest to the upper-left corner is in the region of the image that contains the two clear masks placed side by side on the table.",
+        "status": "success"
+    },
+    {
+        "question_id": "QL2-152",
+        "image_id": "F03_S01_V1",
+        "image_ids": [
+            "F03_S01_V1"
+        ],
+        "category": "spatial_reasoning",
+        "model_name": "qwen2.5vl:3b",
+        "question": "Which region of the image contains the oxygen mask object closest to the upper-left corner?",
+        "answer_type": "position",
+        "ground_truth": "middle_left",
+        "model_answer": "The oxygen mask object closest to the upper-left corner is located in the region of the image that contains the two oxygen masks placed on the table.",
+        "status": "success"
+    },
+    {
+        "question_id": "QL2-153",
+        "image_id": "F03_S02_V0",
+        "image_ids": [
+            "F03_S02_V0"
+        ],
+        "category": "spatial_reasoning",
+        "model_name": "qwen2.5vl:3b",
+        "question": "Which region of the image contains the oxygen mask object closest to the upper-left corner?",
+        "answer_type": "position",
+        "ground_truth": "middle_left",
+        "model_answer": "The region of the image containing the oxygen mask object closest to the upper-left corner is the first one from the left.",
+        "status": "success"
+    },
+    {
+        "question_id": "QL2-154",
+        "image_id": "F03_S02_V1",
+        "image_ids": [
+            "F03_S02_V1"
+        ],
+        "category": "spatial_reasoning",
+        "model_name": "qwen2.5vl:3b",
+        "question": "Which region of the image contains the oxygen mask object closest to the upper-left corner?",
+        "answer_type": "position",
+        "ground_truth": "middle_left",
+        "model_answer": "The oxygen mask object closest to the upper-left corner is in the region containing the first mask from the left.",
+        "status": "success"
+    },
+    {
+        "question_id": "QL2-155",
+        "image_id": "F03_S03_V0",
+        "image_ids": [
+            "F03_S03_V0"
+        ],
+        "category": "spatial_reasoning",
+        "model_name": "qwen2.5vl:3b",
+        "question": "Which region of the image contains the oxygen mask object closest to the upper-left corner?",
+        "answer_type": "position",
+        "ground_truth": "lower_left",
+        "model_answer": "The oxygen mask object closest to the upper-left corner is in the region containing the clear mask with a white strap and a clear tube.",
+        "status": "success"
+    },
+    {
+        "question_id": "QL2-156",
+        "image_id": "F03_S03_V1",
+        "image_ids": [
+            "F03_S03_V1"
+        ],
+        "category": "spatial_reasoning",
+        "model_name": "qwen2.5vl:3b",
+        "question": "Which region of the image contains the oxygen mask object closest to the upper-left corner?",
+        "answer_type": "position",
+        "ground_truth": "lower_left",
+        "model_answer": "The oxygen mask object closest to the upper-left corner is in the region containing the oxygen mask on the left side of the image.",
+        "status": "success"
+    },
+    {
+        "question_id": "QL2-157",
+        "image_id": "F03_S04_V0",
+        "image_ids": [
+            "F03_S04_V0"
+        ],
+        "category": "spatial_reasoning",
+        "model_name": "qwen2.5vl:3b",
+        "question": "Which region of the image contains the oxygen mask object closest to the upper-left corner?",
+        "answer_type": "position",
+        "ground_truth": "lower_left",
+        "model_answer": "The region of the image containing the oxygen mask object closest to the upper-left corner is the one with the two clear, cone-shaped objects.",
+        "status": "success"
+    },
+    {
+        "question_id": "QL2-158",
+        "image_id": "F03_S04_V1",
+        "image_ids": [
+            "F03_S04_V1"
+        ],
+        "category": "spatial_reasoning",
+        "model_name": "qwen2.5vl:3b",
+        "question": "Which region of the image contains the oxygen mask object closest to the upper-left corner?",
+        "answer_type": "position",
+        "ground_truth": "lower_left",
+        "model_answer": "The oxygen mask object closest to the upper-left corner is located in the lower-left region of the image.",
+        "status": "success"
+    },
+    {
+        "question_id": "QL2-159",
+        "image_id": "F03_S05_V0",
+        "image_ids": [
+            "F03_S05_V0"
+        ],
+        "category": "spatial_reasoning",
+        "model_name": "qwen2.5vl:3b",
+        "question": "Which region of the image contains the oxygen mask object closest to the upper-left corner?",
+        "answer_type": "position",
+        "ground_truth": "middle_left",
+        "model_answer": "The oxygen mask object closest to the upper-left corner is located in the middle of the image.",
+        "status": "success"
+    },
+    {
+        "question_id": "QL2-160",
+        "image_id": "F03_S05_V1",
+        "image_ids": [
+            "F03_S05_V1"
+        ],
+        "category": "spatial_reasoning",
+        "model_name": "qwen2.5vl:3b",
+        "question": "Which region of the image contains the oxygen mask object closest to the upper-left corner?",
+        "answer_type": "position",
+        "ground_truth": "middle_left",
+        "model_answer": "The region of the image containing the oxygen mask object closest to the upper-left corner is the one with the first mask in the sequence.",
+        "status": "success"
+    },
+    {
+        "question_id": "QL2-161",
+        "image_id": "F01_S01_V1",
+        "image_ids": [
+            "F01_S01_V1"
+        ],
+        "category": "missing_item_detection",
+        "model_name": "qwen2.5vl:3b",
+        "question": "Is a forceps visible in this emergency crash cart image?",
+        "answer_type": "boolean",
+        "ground_truth": false,
+        "model_answer": "uncertain",
+        "status": "success"
+    },
+    {
+        "question_id": "QL2-162",
+        "image_id": "F01_S01_V2",
+        "image_ids": [
+            "F01_S01_V2"
+        ],
+        "category": "missing_item_detection",
+        "model_name": "qwen2.5vl:3b",
+        "question": "Is a gauze pack visible in this emergency crash cart image?",
+        "answer_type": "boolean",
+        "ground_truth": false,
+        "model_answer": "Yes",
+        "status": "success"
+    },
+    {
+        "question_id": "QL2-163",
+        "image_id": "F01_S02_V0",
+        "image_ids": [
+            "F01_S02_V0"
+        ],
+        "category": "missing_item_detection",
+        "model_name": "qwen2.5vl:3b",
+        "question": "Is a gauze pad visible in this emergency crash cart image?",
+        "answer_type": "boolean",
+        "ground_truth": false,
+        "model_answer": "Yes",
+        "status": "success"
+    },
+    {
+        "question_id": "QL2-164",
+        "image_id": "F01_S02_V1",
+        "image_ids": [
+            "F01_S02_V1"
+        ],
+        "category": "missing_item_detection",
+        "model_name": "qwen2.5vl:3b",
+        "question": "Is a gloves pair visible in this emergency crash cart image?",
+        "answer_type": "boolean",
+        "ground_truth": false,
+        "model_answer": "Yes",
+        "status": "success"
+    },
+    {
+        "question_id": "QL2-165",
+        "image_id": "F01_S03_V0",
+        "image_ids": [
+            "F01_S03_V0"
+        ],
+        "category": "missing_item_detection",
+        "model_name": "qwen2.5vl:3b",
+        "question": "Is a medical tape roll visible in this emergency crash cart image?",
+        "answer_type": "boolean",
+        "ground_truth": false,
+        "model_answer": "Yes",
+        "status": "success"
+    },
+    {
+        "question_id": "QL2-166",
+        "image_id": "F01_S03_V1",
+        "image_ids": [
+            "F01_S03_V1"
+        ],
+        "category": "missing_item_detection",
+        "model_name": "qwen2.5vl:3b",
+        "question": "Is a nebulizer cup visible in this emergency crash cart image?",
+        "answer_type": "boolean",
+        "ground_truth": false,
+        "model_answer": "Yes",
+        "status": "success"
+    },
+    {
+        "question_id": "QL2-167",
+        "image_id": "F01_S04_V0",
+        "image_ids": [
+            "F01_S04_V0"
+        ],
+        "category": "missing_item_detection",
+        "model_name": "qwen2.5vl:3b",
+        "question": "Is a oxygen tubing coil visible in this emergency crash cart image?",
+        "answer_type": "boolean",
+        "ground_truth": false,
+        "model_answer": "Yes",
+        "status": "success"
+    },
+    {
+        "question_id": "QL2-168",
+        "image_id": "F01_S04_V1",
+        "image_ids": [
+            "F01_S04_V1"
+        ],
+        "category": "missing_item_detection",
+        "model_name": "qwen2.5vl:3b",
+        "question": "Is a portable oxygen cylinder visible in this emergency crash cart image?",
+        "answer_type": "boolean",
+        "ground_truth": false,
+        "model_answer": "uncertain",
+        "status": "success"
+    },
+    {
+        "question_id": "QL2-169",
+        "image_id": "F01_S05_V0",
+        "image_ids": [
+            "F01_S05_V0"
+        ],
+        "category": "missing_item_detection",
+        "model_name": "qwen2.5vl:3b",
+        "question": "Is a scissors visible in this emergency crash cart image?",
+        "answer_type": "boolean",
+        "ground_truth": false,
+        "model_answer": "uncertain",
+        "status": "success"
+    },
+    {
+        "question_id": "QL2-170",
+        "image_id": "F01_S05_V1",
+        "image_ids": [
+            "F01_S05_V1"
+        ],
+        "category": "missing_item_detection",
+        "model_name": "qwen2.5vl:3b",
+        "question": "Is a forceps visible in this emergency crash cart image?",
+        "answer_type": "boolean",
+        "ground_truth": false,
+        "model_answer": "uncertain",
+        "status": "success"
+    },
+    {
+        "question_id": "QL2-171",
+        "image_id": "F02_S01_V0",
+        "image_ids": [
+            "F02_S01_V0"
+        ],
+        "category": "missing_item_detection",
+        "model_name": "qwen2.5vl:3b",
+        "question": "Is a gauze pad visible in this medical supply shelf image?",
+        "answer_type": "boolean",
+        "ground_truth": false,
+        "model_answer": "Yes",
+        "status": "success"
+    },
+    {
+        "question_id": "QL2-172",
+        "image_id": "F02_S01_V1",
+        "image_ids": [
+            "F02_S01_V1"
+        ],
+        "category": "missing_item_detection",
+        "model_name": "qwen2.5vl:3b",
+        "question": "Is a gloves visible in this medical supply shelf image?",
+        "answer_type": "boolean",
+        "ground_truth": false,
+        "model_answer": "Yes",
+        "status": "success"
+    },
+    {
+        "question_id": "QL2-173",
+        "image_id": "F02_S02_V0",
+        "image_ids": [
+            "F02_S02_V0"
+        ],
+        "category": "missing_item_detection",
+        "model_name": "qwen2.5vl:3b",
+        "question": "Is a nebulizer cup visible in this medical supply shelf image?",
+        "answer_type": "boolean",
+        "ground_truth": false,
+        "model_answer": "uncertain",
+        "status": "success"
+    },
+    {
+        "question_id": "QL2-174",
+        "image_id": "F02_S02_V1",
+        "image_ids": [
+            "F02_S02_V1"
+        ],
+        "category": "missing_item_detection",
+        "model_name": "qwen2.5vl:3b",
+        "question": "Is a oxygen mask visible in this medical supply shelf image?",
+        "answer_type": "boolean",
+        "ground_truth": false,
+        "model_answer": "uncertain",
+        "status": "success"
+    },
+    {
+        "question_id": "QL2-175",
+        "image_id": "F02_S03_V0",
+        "image_ids": [
+            "F02_S03_V0"
+        ],
+        "category": "missing_item_detection",
+        "model_name": "qwen2.5vl:3b",
+        "question": "Is a oxygen tubing coil visible in this medical supply shelf image?",
+        "answer_type": "boolean",
+        "ground_truth": false,
+        "model_answer": "uncertain",
+        "status": "success"
+    },
+    {
+        "question_id": "QL2-176",
+        "image_id": "F02_S03_V1",
+        "image_ids": [
+            "F02_S03_V1"
+        ],
+        "category": "missing_item_detection",
+        "model_name": "qwen2.5vl:3b",
+        "question": "Is a portable oxygen cylinder visible in this medical supply shelf image?",
+        "answer_type": "boolean",
+        "ground_truth": false,
+        "model_answer": "uncertain",
+        "status": "success"
+    },
+    {
+        "question_id": "QL2-177",
+        "image_id": "F02_S04_V0",
+        "image_ids": [
+            "F02_S04_V0"
+        ],
+        "category": "missing_item_detection",
+        "model_name": "qwen2.5vl:3b",
+        "question": "Is a scissors visible in this medical supply shelf image?",
+        "answer_type": "boolean",
+        "ground_truth": false,
+        "model_answer": "uncertain",
+        "status": "success"
+    },
+    {
+        "question_id": "QL2-178",
+        "image_id": "F02_S04_V1",
+        "image_ids": [
+            "F02_S04_V1"
+        ],
+        "category": "missing_item_detection",
+        "model_name": "qwen2.5vl:3b",
+        "question": "Is a syringe visible in this medical supply shelf image?",
+        "answer_type": "boolean",
+        "ground_truth": false,
+        "model_answer": "uncertain",
+        "status": "success"
+    },
+    {
+        "question_id": "QL2-179",
+        "image_id": "F02_S05_V0",
+        "image_ids": [
+            "F02_S05_V0"
+        ],
+        "category": "missing_item_detection",
+        "model_name": "qwen2.5vl:3b",
+        "question": "Is a forceps visible in this medical supply shelf image?",
+        "answer_type": "boolean",
+        "ground_truth": false,
+        "model_answer": "uncertain",
+        "status": "success"
+    },
+    {
+        "question_id": "QL2-180",
+        "image_id": "F02_S05_V1",
+        "image_ids": [
+            "F02_S05_V1"
+        ],
+        "category": "missing_item_detection",
+        "model_name": "qwen2.5vl:3b",
+        "question": "Is a gauze pad visible in this medical supply shelf image?",
+        "answer_type": "boolean",
+        "ground_truth": false,
+        "model_answer": "Yes",
+        "status": "success"
+    },
+    {
+        "question_id": "QL2-181",
+        "image_id": "F01_S01_V1",
+        "image_ids": [
+            "F01_S01_V1",
+            "F01_S01_V2"
+        ],
+        "category": "visual_comparison",
+        "model_name": "qwen2.5vl:3b",
+        "question": "Compare the two versions of scene F01_S01. Did the visible equipment counts change? Report the count of each equipment category in the first and second image.",
+        "answer_type": "comparison",
+        "ground_truth": {
+            "status": "same",
+            "counts": {
+                "bandage_roll": [
+                    1,
+                    1
+                ],
+                "gloves": [
+                    1,
+                    1
+                ],
+                "oxygen_mask": [
+                    3,
+                    3
+                ],
+                "syringe": [
+                    2,
+                    2
+                ]
+            },
+            "changed_classes": []
+        },
+        "model_answer": "In the first image, there are three medical masks and two syringes on the tray. In the second image, there are three medical masks and two syringes on the tray. Therefore, the counts of medical masks and syringes did not change.",
+        "status": "success"
+    },
+    {
+        "question_id": "QL2-182",
+        "image_id": "F01_S02_V0",
+        "image_ids": [
+            "F01_S02_V0",
+            "F01_S02_V1"
+        ],
+        "category": "visual_comparison",
+        "model_name": "qwen2.5vl:3b",
+        "question": "Compare the two versions of scene F01_S02. Did the visible equipment counts change? Report the count of each equipment category in the first and second image.",
+        "answer_type": "comparison",
+        "ground_truth": {
+            "status": "same",
+            "counts": {
+                "bandage_roll": [
+                    1,
+                    1
+                ],
+                "gloves": [
+                    1,
+                    1
+                ],
+                "oxygen_mask": [
+                    2,
+                    2
+                ],
+                "syringe": [
+                    2,
+                    2
+                ]
+            },
+            "changed_classes": []
+        },
+        "model_answer": "In the first image, there is a blue medical cart with a tray containing medical supplies, including two oxygen masks, two syringes, a roll of gauze, and a pair of blue gloves. There is also a monitor on top of the cart.\n\nIn the second image, the blue medical cart with the tray of medical supplies is still present, but the monitor is no longer visible. The tray now contains the same items as in the first image: two oxygen masks, two syringes, a roll of gauze, and a pair of blue gloves.\n\nTherefore, the counts for each equipment category are as follows:\n- Oxygen masks: 2 (unchanged)\n- Syringes: 2 (unchanged)\n- Gauze: 1 (unchanged)\n- Gloves: 1 (unchanged)\n\nThe counts for the monitor are:\n- First image: 1 (unchanged)\n- Second image: 0 (removed)",
+        "status": "success"
+    },
+    {
+        "question_id": "QL2-183",
+        "image_id": "F01_S03_V0",
+        "image_ids": [
+            "F01_S03_V0",
+            "F01_S03_V1"
+        ],
+        "category": "visual_comparison",
+        "model_name": "qwen2.5vl:3b",
+        "question": "Compare the two versions of scene F01_S03. Did the visible equipment counts change? Report the count of each equipment category in the first and second image.",
+        "answer_type": "comparison",
+        "ground_truth": {
+            "status": "same",
+            "counts": {
+                "bandage_roll": [
+                    1,
+                    1
+                ],
+                "gloves": [
+                    1,
+                    1
+                ],
+                "oxygen_mask": [
+                    2,
+                    2
+                ],
+                "syringe": [
+                    2,
+                    2
+                ]
+            },
+            "changed_classes": []
+        },
+        "model_answer": "The visible equipment counts did not change. \n\nIn both images, there is:\n- One blue medical cart with drawers\n- Two oxygen masks\n- Two syringes\n- One roll of gauze\n- One pair of blue gloves\n- One medical monitor\n- One medical bed",
+        "status": "success"
+    },
+    {
+        "question_id": "QL2-184",
+        "image_id": "F01_S04_V0",
+        "image_ids": [
+            "F01_S04_V0",
+            "F01_S04_V1"
+        ],
+        "category": "visual_comparison",
+        "model_name": "qwen2.5vl:3b",
+        "question": "Compare the two versions of scene F01_S04. Did the visible equipment counts change? Report the count of each equipment category in the first and second image.",
+        "answer_type": "comparison",
+        "ground_truth": {
+            "status": "same",
+            "counts": {
+                "bandage_roll": [
+                    2,
+                    2
+                ],
+                "gloves": [
+                    1,
+                    1
+                ],
+                "oxygen_mask": [
+                    1,
+                    1
+                ],
+                "syringe": [
+                    2,
+                    2
+                ]
+            },
+            "changed_classes": []
+        },
+        "model_answer": "In the first image, there is a medical cart with a blue cabinet, a medical mask, two syringes, two rolls of gauze, and a pair of blue gloves. There is also a medical monitor on the wall.\n\nIn the second image, the medical cart with the blue cabinet and the medical mask remain the same. However, the two syringes and the two rolls of gauze are no longer visible. The pair of blue gloves is still present.\n\nTherefore, the counts of each equipment category are as follows:\n- Medical cart with blue cabinet: 1 (unchanged)\n- Medical mask: 1 (unchanged)\n- Syringes: 0 (unchanged)\n- Rolls of gauze: 0 (unchanged)\n- Gloves: 1 (unchanged)\n\nThe number of medical monitors has changed from 1 to 0.",
+        "status": "success"
+    },
+    {
+        "question_id": "QL2-185",
+        "image_id": "F01_S05_V0",
+        "image_ids": [
+            "F01_S05_V0",
+            "F01_S05_V1"
+        ],
+        "category": "visual_comparison",
+        "model_name": "qwen2.5vl:3b",
+        "question": "Compare the two versions of scene F01_S05. Did the visible equipment counts change? Report the count of each equipment category in the first and second image.",
+        "answer_type": "comparison",
+        "ground_truth": {
+            "status": "same",
+            "counts": {
+                "bandage_roll": [
+                    1,
+                    1
+                ],
+                "gloves": [
+                    1,
+                    1
+                ],
+                "oxygen_mask": [
+                    3,
+                    3
+                ],
+                "syringe": [
+                    1,
+                    1
+                ]
+            },
+            "changed_classes": []
+        },
+        "model_answer": "The counts of the visible equipment in the two versions of the scene F01_S05 are as follows:\n\n**First Image:**\n- Medical monitor: 1\n- Syringe: 1\n- Roll of gauze: 1\n- Blue gloves: 1\n\n**Second Image:**\n- Medical monitor: 1\n- Syringe: 1\n- Roll of gauze: 1\n- Blue gloves: 1\n\nThe counts of each equipment category did not change between the two images.",
+        "status": "success"
+    },
+    {
+        "question_id": "QL2-186",
+        "image_id": "F02_S01_V0",
+        "image_ids": [
+            "F02_S01_V0",
+            "F02_S01_V1"
+        ],
+        "category": "visual_comparison",
+        "model_name": "qwen2.5vl:3b",
+        "question": "Compare the two versions of scene F02_S01. Did the visible equipment counts change? Report the count of each equipment category in the first and second image.",
+        "answer_type": "comparison",
+        "ground_truth": {
+            "status": "same",
+            "counts": {
+                "bandage_roll": [
+                    2,
+                    2
+                ],
+                "gauze_pack": [
+                    3,
+                    3
+                ],
+                "gloves_pair": [
+                    1,
+                    1
+                ],
+                "medical_tape_roll": [
+                    1,
+                    1
+                ]
+            },
+            "changed_classes": []
+        },
+        "model_answer": "In the first image, there are 5 pieces of equipment: 2 rolls of bandages, 2 sterile pads, and 1 pair of gloves. In the second image, there are 4 pieces of equipment: 2 rolls of bandages, 1 sterile pad, and 1 pair of gloves.",
+        "status": "success"
+    },
+    {
+        "question_id": "QL2-187",
+        "image_id": "F02_S02_V0",
+        "image_ids": [
+            "F02_S02_V0",
+            "F02_S02_V1"
+        ],
+        "category": "visual_comparison",
+        "model_name": "qwen2.5vl:3b",
+        "question": "Compare the two versions of scene F02_S02. Did the visible equipment counts change? Report the count of each equipment category in the first and second image.",
+        "answer_type": "comparison",
+        "ground_truth": {
+            "status": "same",
+            "counts": {
+                "bandage_roll": [
+                    1,
+                    1
+                ],
+                "gauze_pack": [
+                    2,
+                    2
+                ],
+                "gloves_pair": [
+                    1,
+                    1
+                ],
+                "medical_tape_roll": [
+                    2,
+                    2
+                ]
+            },
+            "changed_classes": []
+        },
+        "model_answer": "In the first image, there are 3 pieces of medical equipment visible: 2 bandages and 1 roll of medical tape. In the second image, there are also 3 pieces of medical equipment visible: 2 bandages and 1 roll of medical tape. Therefore, the counts of each equipment category did not change.",
+        "status": "success"
+    },
+    {
+        "question_id": "QL2-188",
+        "image_id": "F02_S03_V0",
+        "image_ids": [
+            "F02_S03_V0",
+            "F02_S03_V1"
+        ],
+        "category": "visual_comparison",
+        "model_name": "qwen2.5vl:3b",
+        "question": "Compare the two versions of scene F02_S03. Did the visible equipment counts change? Report the count of each equipment category in the first and second image.",
+        "answer_type": "comparison",
+        "ground_truth": {
+            "status": "same",
+            "counts": {
+                "bandage_roll": [
+                    2,
+                    2
+                ],
+                "gauze_pack": [
+                    4,
+                    4
+                ],
+                "gloves_pair": [
+                    1,
+                    1
+                ],
+                "medical_tape_roll": [
+                    1,
+                    1
+                ]
+            },
+            "changed_classes": []
+        },
+        "model_answer": "The counts of the equipment categories did not change between the two versions of the scene.",
+        "status": "success"
+    },
+    {
+        "question_id": "QL2-189",
+        "image_id": "F02_S04_V0",
+        "image_ids": [
+            "F02_S04_V0",
+            "F02_S04_V1"
+        ],
+        "category": "visual_comparison",
+        "model_name": "qwen2.5vl:3b",
+        "question": "Compare the two versions of scene F02_S04. Did the visible equipment counts change? Report the count of each equipment category in the first and second image.",
+        "answer_type": "comparison",
+        "ground_truth": {
+            "status": "same",
+            "counts": {
+                "bandage_roll": [
+                    3,
+                    3
+                ],
+                "gauze_pack": [
+                    2,
+                    2
+                ],
+                "gloves_pair": [
+                    2,
+                    2
+                ],
+                "medical_tape_roll": [
+                    1,
+                    1
+                ]
+            },
+            "changed_classes": []
+        },
+        "model_answer": "The counts of equipment categories did not change between the two versions of the scene F02_S04.",
+        "status": "success"
+    },
+    {
+        "question_id": "QL2-190",
+        "image_id": "F02_S05_V0",
+        "image_ids": [
+            "F02_S05_V0",
+            "F02_S05_V1"
+        ],
+        "category": "visual_comparison",
+        "model_name": "qwen2.5vl:3b",
+        "question": "Compare the two versions of scene F02_S05. Did the visible equipment counts change? Report the count of each equipment category in the first and second image.",
+        "answer_type": "comparison",
+        "ground_truth": {
+            "status": "same",
+            "counts": {
+                "bandage_roll": [
+                    1,
+                    1
+                ],
+                "gauze_pack": [
+                    3,
+                    3
+                ],
+                "gloves_pair": [
+                    1,
+                    1
+                ],
+                "medical_tape_roll": [
+                    2,
+                    2
+                ]
+            },
+            "changed_classes": []
+        },
+        "model_answer": "The counts of equipment categories did not change between the two versions of the scene F02_S05.",
+        "status": "success"
+    },
+    {
+        "question_id": "QL2-191",
+        "image_id": "F03_S01_V0",
+        "image_ids": [
+            "F03_S01_V0",
+            "F03_S01_V1"
+        ],
+        "category": "visual_comparison",
+        "model_name": "qwen2.5vl:3b",
+        "question": "Compare the two versions of scene F03_S01. Did the visible equipment counts change? Report the count of each equipment category in the first and second image.",
+        "answer_type": "comparison",
+        "ground_truth": {
+            "status": "same",
+            "counts": {
+                "nebulizer_cup": [
+                    1,
+                    1
+                ],
+                "oxygen_mask": [
+                    2,
+                    2
+                ],
+                "oxygen_tubing_coil": [
+                    2,
+                    2
+                ],
+                "portable_oxygen_cylinder": [
+                    1,
+                    1
+                ]
+            },
+            "changed_classes": []
+        },
+        "model_answer": "The visible equipment counts did not change. The count of each equipment category in both images is as follows:\n\n1. Oxygen tank: 1\n2. Mask: 2\n3. Tubing: 3\n4. Pressure gauge: 1",
+        "status": "success"
+    },
+    {
+        "question_id": "QL2-192",
+        "image_id": "F03_S02_V0",
+        "image_ids": [
+            "F03_S02_V0",
+            "F03_S02_V1"
+        ],
+        "category": "visual_comparison",
+        "model_name": "qwen2.5vl:3b",
+        "question": "Compare the two versions of scene F03_S02. Did the visible equipment counts change? Report the count of each equipment category in the first and second image.",
+        "answer_type": "comparison",
+        "ground_truth": {
+            "status": "same",
+            "counts": {
+                "nebulizer_cup": [
+                    2,
+                    2
+                ],
+                "oxygen_mask": [
+                    3,
+                    3
+                ],
+                "oxygen_tubing_coil": [
+                    1,
+                    1
+                ],
+                "portable_oxygen_cylinder": [
+                    1,
+                    1
+                ]
+            },
+            "changed_classes": []
+        },
+        "model_answer": "The counts of the visible equipment categories did not change between the two versions of the scene F03_S02. \n\nIn both images, there are:\n- 4 oxygen masks\n- 1 oxygen hose\n- 2 oxygen tanks",
+        "status": "success"
+    },
+    {
+        "question_id": "QL2-193",
+        "image_id": "F03_S03_V0",
+        "image_ids": [
+            "F03_S03_V0",
+            "F03_S03_V1"
+        ],
+        "category": "visual_comparison",
+        "model_name": "qwen2.5vl:3b",
+        "question": "Compare the two versions of scene F03_S03. Did the visible equipment counts change? Report the count of each equipment category in the first and second image.",
+        "answer_type": "comparison",
+        "ground_truth": {
+            "status": "same",
+            "counts": {
+                "nebulizer_cup": [
+                    1,
+                    1
+                ],
+                "oxygen_mask": [
+                    1,
+                    1
+                ],
+                "oxygen_tubing_coil": [
+                    3,
+                    3
+                ],
+                "portable_oxygen_cylinder": [
+                    2,
+                    2
+                ]
+            },
+            "changed_classes": []
+        },
+        "model_answer": "The visible equipment counts did not change. Both images show the same equipment categories.\n\nFirst image: \n- 1 oxygen tank\n- 1 oxygen mask\n- 3 oxygen tubes\n\nSecond image: \n- 1 oxygen tank\n- 1 oxygen mask\n- 3 oxygen tubes",
+        "status": "success"
+    },
+    {
+        "question_id": "QL2-194",
+        "image_id": "F03_S04_V0",
+        "image_ids": [
+            "F03_S04_V0",
+            "F03_S04_V1"
+        ],
+        "category": "visual_comparison",
+        "model_name": "qwen2.5vl:3b",
+        "question": "Compare the two versions of scene F03_S04. Did the visible equipment counts change? Report the count of each equipment category in the first and second image.",
+        "answer_type": "comparison",
+        "ground_truth": {
+            "status": "same",
+            "counts": {
+                "nebulizer_cup": [
+                    2,
+                    2
+                ],
+                "oxygen_mask": [
+                    2,
+                    2
+                ],
+                "oxygen_tubing_coil": [
+                    1,
+                    1
+                ],
+                "portable_oxygen_cylinder": [
+                    1,
+                    1
+                ]
+            },
+            "changed_classes": []
+        },
+        "model_answer": "The counts of the visible equipment categories in both images are as follows:\n\n**Image 1:**\n- Oxygen tank: 1\n- Nebulizer mask: 2\n- Nebulizer tubing: 1\n\n**Image 2:**\n- Oxygen tank: 1\n- Nebulizer mask: 2\n- Nebulizer tubing: 1\n\nThe counts of each equipment category did not change between the two images.",
+        "status": "success"
+    },
+    {
+        "question_id": "QL2-195",
+        "image_id": "F03_S05_V0",
+        "image_ids": [
+            "F03_S05_V0",
+            "F03_S05_V1"
+        ],
+        "category": "visual_comparison",
+        "model_name": "qwen2.5vl:3b",
+        "question": "Compare the two versions of scene F03_S05. Did the visible equipment counts change? Report the count of each equipment category in the first and second image.",
+        "answer_type": "comparison",
+        "ground_truth": {
+            "status": "same",
+            "counts": {
+                "nebulizer_cup": [
+                    1,
+                    1
+                ],
+                "oxygen_mask": [
+                    3,
+                    3
+                ],
+                "oxygen_tubing_coil": [
+                    2,
+                    2
+                ],
+                "portable_oxygen_cylinder": [
+                    1,
+                    1
+                ]
+            },
+            "changed_classes": []
+        },
+        "model_answer": "In the first image, there are 3 oxygen masks and 2 oxygen tanks. In the second image, there are 3 oxygen masks and 2 oxygen tanks. The counts of each equipment category did not change.",
+        "status": "success"
+    },
+    {
+        "question_id": "QL2-196",
+        "image_id": "F04_S01_V0",
+        "image_ids": [
+            "F04_S01_V0",
+            "F04_S01_V1"
+        ],
+        "category": "visual_comparison",
+        "model_name": "qwen2.5vl:3b",
+        "question": "Compare the two versions of scene F04_S01. Did the visible equipment counts change? Report the count of each equipment category in the first and second image.",
+        "answer_type": "comparison",
+        "ground_truth": {
+            "status": "same",
+            "counts": {
+                "bandage_roll": [
+                    2,
+                    2
+                ],
+                "forceps": [
+                    1,
+                    1
+                ],
+                "gauze_pad": [
+                    2,
+                    2
+                ],
+                "medical_tape_roll": [
+                    1,
+                    1
+                ],
+                "scissors": [
+                    2,
+                    2
+                ]
+            },
+            "changed_classes": []
+        },
+        "model_answer": "The counts of equipment categories did not change between the two versions of the scene.\n\nIn both images, there are:\n- 2 pairs of scissors\n- 2 rolls of bandages\n- 2 rolls of gauze\n- 2 folded towels",
+        "status": "success"
+    },
+    {
+        "question_id": "QL2-197",
+        "image_id": "F04_S02_V0",
+        "image_ids": [
+            "F04_S02_V0",
+            "F04_S02_V1"
+        ],
+        "category": "visual_comparison",
+        "model_name": "qwen2.5vl:3b",
+        "question": "Compare the two versions of scene F04_S02. Did the visible equipment counts change? Report the count of each equipment category in the first and second image.",
+        "answer_type": "comparison",
+        "ground_truth": {
+            "status": "same",
+            "counts": {
+                "bandage_roll": [
+                    1,
+                    1
+                ],
+                "forceps": [
+                    2,
+                    2
+                ],
+                "gauze_pad": [
+                    2,
+                    2
+                ],
+                "medical_tape_roll": [
+                    2,
+                    2
+                ],
+                "scissors": [
+                    1,
+                    1
+                ]
+            },
+            "changed_classes": []
+        },
+        "model_answer": "The visible equipment counts did not change. The count of each equipment category in both images is as follows:\n\n- Scissors: 2\n- Tweezers: 2\n- Bandages: 2\n- Rolls of bandage: 2",
+        "status": "success"
+    },
+    {
+        "question_id": "QL2-198",
+        "image_id": "F04_S03_V0",
+        "image_ids": [
+            "F04_S03_V0",
+            "F04_S03_V1"
+        ],
+        "category": "visual_comparison",
+        "model_name": "qwen2.5vl:3b",
+        "question": "Compare the two versions of scene F04_S03. Did the visible equipment counts change? Report the count of each equipment category in the first and second image.",
+        "answer_type": "comparison",
+        "ground_truth": {
+            "status": "same",
+            "counts": {
+                "bandage_roll": [
+                    2,
+                    2
+                ],
+                "forceps": [
+                    1,
+                    1
+                ],
+                "gauze_pad": [
+                    3,
+                    3
+                ],
+                "medical_tape_roll": [
+                    1,
+                    1
+                ],
+                "scissors": [
+                    1,
+                    1
+                ]
+            },
+            "changed_classes": []
+        },
+        "model_answer": "The counts of equipment categories did not change between the two versions of the scene F04_S03. \n\nIn both images, there are:\n- 1 metal tray\n- 1 roll of gauze\n- 1 roll of bandage\n- 1 pair of scissors\n- 1 pair of tweezers\n- 4 white cloth squares",
+        "status": "success"
+    },
+    {
+        "question_id": "QL2-199",
+        "image_id": "F04_S04_V0",
+        "image_ids": [
+            "F04_S04_V0",
+            "F04_S04_V1"
+        ],
+        "category": "visual_comparison",
+        "model_name": "qwen2.5vl:3b",
+        "question": "Compare the two versions of scene F04_S04. Did the visible equipment counts change? Report the count of each equipment category in the first and second image.",
+        "answer_type": "comparison",
+        "ground_truth": {
+            "status": "same",
+            "counts": {
+                "bandage_roll": [
+                    2,
+                    2
+                ],
+                "forceps": [
+                    1,
+                    1
+                ],
+                "gauze_pad": [
+                    2,
+                    2
+                ],
+                "medical_tape_roll": [
+                    2,
+                    2
+                ],
+                "scissors": [
+                    1,
+                    1
+                ]
+            },
+            "changed_classes": []
+        },
+        "model_answer": "The counts of equipment categories did not change between the two versions of the scene F04_S04.",
+        "status": "success"
+    },
+    {
+        "question_id": "QL2-200",
+        "image_id": "F04_S05_V0",
+        "image_ids": [
+            "F04_S05_V0",
+            "F04_S05_V1"
+        ],
+        "category": "visual_comparison",
+        "model_name": "qwen2.5vl:3b",
+        "question": "Compare the two versions of scene F04_S05. Did the visible equipment counts change? Report the count of each equipment category in the first and second image.",
+        "answer_type": "comparison",
+        "ground_truth": {
+            "status": "same",
+            "counts": {
+                "bandage_roll": [
+                    2,
+                    2
+                ],
+                "forceps": [
+                    1,
+                    1
+                ],
+                "gauze_pad": [
+                    3,
+                    3
+                ],
+                "medical_tape_roll": [
+                    1,
+                    1
+                ],
+                "scissors": [
+                    1,
+                    1
+                ]
+            },
+            "changed_classes": []
+        },
+        "model_answer": "The counts of equipment categories did not change between the two versions of the scene F04_S05.",
+        "status": "success"
+    }
+]

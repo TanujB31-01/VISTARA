@@ -1,0 +1,63 @@
+{
+    "project": "VISTARA",
+    "scoring_engine": "V3.4",
+    "model": "qwen2.5vl:3b",
+    "total_questions": 200,
+    "correct": 65,
+    "partial": 30,
+    "incorrect": 48,
+    "uncertain": 33,
+    "manual_review": 24,
+    "strict_accuracy_percentage": 32.5,
+    "weighted_automatic_accuracy_percentage": 58.38,
+    "automatic_scored_questions": 143,
+    "automatic_scoring_coverage_percentage": 71.5,
+    "uncertainty_percentage": 16.5,
+    "category_breakdown": {
+        "object_identification": {
+            "partial": 18,
+            "uncertain": 22
+        },
+        "object_counting": {
+            "correct": 23,
+            "incorrect": 27
+        },
+        "presence_absence": {
+            "correct": 40
+        },
+        "spatial_reasoning": {
+            "manual_review": 22,
+            "incorrect": 6,
+            "correct": 2
+        },
+        "missing_item_detection": {
+            "uncertain": 11,
+            "incorrect": 9
+        },
+        "visual_comparison": {
+            "partial": 12,
+            "manual_review": 2,
+            "incorrect": 6
+        }
+    },
+    "methodology_notes": [
+        "V3.4 is a separate scoring engine; V3.2 and V3.3 files are preserved.",
+        "Identification and unchanged categories retain V3.2 scoring logic.",
+        "Counting uses conservative class-specific aliases.",
+        "Ambiguous object descriptions are left unparsed rather than guessed.",
+        "Count extraction supports numbers before and after object descriptions.",
+        "Count association is restricted to nearby number-object phrases.",
+        "Repeated synonyms with the same count are not double-counted.",
+        "Conflicting count mentions are not automatically resolved.",
+        "Spatial object selection uses center_x + center_y, matching the question generator.",
+        "Vague spatial descriptions are sent to manual review.",
+        "Spatial ground truth is checked against verified annotations.",
+        "Comparison scoring checks separate first/second image counts.",
+        "Shared counts are accepted only when corresponding ground-truth counts are equal.",
+        "Comparison status can be inferred from complete separate count sections.",
+        "Contradictory comparison status and count evidence is sent to manual review.",
+        "Missing-item questions test cross-family absent-object detection, not clinical inventory readiness.",
+        "Uncertain answers are reported separately.",
+        "All metrics remain preliminary until manual validation."
+    ]
+}

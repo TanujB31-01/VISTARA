@@ -1,0 +1,60 @@
+{
+    "project": "VISTARA",
+    "scoring_engine": "V3.2",
+    "model": "qwen2.5vl:3b",
+    "total_questions": 200,
+    "correct": 66,
+    "partial": 28,
+    "incorrect": 59,
+    "uncertain": 33,
+    "manual_review": 14,
+    "strict_accuracy_percentage": 33.0,
+    "weighted_automatic_accuracy_percentage": 54.56,
+    "automatic_scored_questions": 153,
+    "automatic_scoring_coverage_percentage": 76.5,
+    "uncertainty_percentage": 16.5,
+    "category_breakdown": {
+        "object_identification": {
+            "partial": 18,
+            "uncertain": 22
+        },
+        "object_counting": {
+            "correct": 23,
+            "incorrect": 27
+        },
+        "presence_absence": {
+            "correct": 40
+        },
+        "spatial_reasoning": {
+            "manual_review": 11,
+            "correct": 3,
+            "incorrect": 16
+        },
+        "missing_item_detection": {
+            "uncertain": 11,
+            "incorrect": 9
+        },
+        "visual_comparison": {
+            "partial": 10,
+            "manual_review": 3,
+            "incorrect": 7
+        }
+    },
+    "methodology_notes": [
+        "V3.2 uses separate output files and preserves V3.1 results.",
+        "Identification uses class-level precision and recall.",
+        "Unsupported equipment claims count as false positives.",
+        "Counting uses class aliases and nearby number expressions.",
+        "Spatial answers require an identifiable 3x3 region.",
+        "Vague spatial descriptions are sent to manual review.",
+        "Equivalent top/upper and bottom/lower region labels are normalized.",
+        "Spatial ground truth is checked against verified annotations.",
+        "Comparison recognizes first/second image and image 1/image 2 sections.",
+        "Comparison checks shared counts when both images are described together.",
+        "Explicitly incorrect reported counts are penalized.",
+        "Contradictory comparison statements are sent to manual review.",
+        "Missing-item questions test cross-family absent-object detection, not clinical inventory readiness.",
+        "Uncertain answers are reported separately.",
+        "All metrics remain preliminary until manual validation."
+    ]
+}

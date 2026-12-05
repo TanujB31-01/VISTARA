@@ -1,0 +1,118 @@
+{
+    "image_id": "F03_S04_V1",
+    "image_path": "dataset/images/F03/candidates/F03_S04_V1.png",
+    "image_properties": {
+        "style": "photorealistic",
+        "width": 1200,
+        "height": 896
+    },
+    "objects": [
+        {
+            "class": "oxygen_mask",
+            "bbox": [
+                68,
+                563,
+                278,
+                689
+            ],
+            "bbox_normalized": [
+                0.056667,
+                0.628348,
+                0.231667,
+                0.768973
+            ],
+            "visibility": "visible"
+        },
+        {
+            "class": "oxygen_mask",
+            "bbox": [
+                278,
+                548,
+                453,
+                680
+            ],
+            "bbox_normalized": [
+                0.231667,
+                0.611607,
+                0.3775,
+                0.758929
+            ],
+            "visibility": "visible"
+        },
+        {
+            "class": "oxygen_tubing_coil",
+            "bbox": [
+                457,
+                545,
+                733,
+                676
+            ],
+            "bbox_normalized": [
+                0.380833,
+                0.608259,
+                0.610833,
+                0.754464
+            ],
+            "visibility": "visible"
+        },
+        {
+            "class": "nebulizer_cup",
+            "bbox": [
+                710,
+                417,
+                827,
+                677
+            ],
+            "bbox_normalized": [
+                0.591667,
+                0.465402,
+                0.689167,
+                0.75558
+            ],
+            "visibility": "visible"
+        },
+        {
+            "class": "nebulizer_cup",
+            "bbox": [
+                820,
+                419,
+                934,
+                650
+            ],
+            "bbox_normalized": [
+                0.683333,
+                0.467634,
+                0.778333,
+                0.725446
+            ],
+            "visibility": "visible"
+        },
+        {
+            "class": "portable_oxygen_cylinder",
+            "bbox": [
+                943,
+                155,
+                1132,
+                648
+            ],
+            "bbox_normalized": [
+                0.785833,
+                0.172991,
+                0.943333,
+                0.723214
+            ],
+            "visibility": "visible"
+        }
+    ],
+    "object_counts": {
+        "oxygen_mask": 2,
+        "oxygen_tubing_coil": 1,
+        "nebulizer_cup": 2,
+        "portable_oxygen_cylinder": 1
+    },
+    "verification": {
+        "ground_truth_verified": true,
+        "verified_by": "manual_visual_inspection",
+        "notes": "All 6 objects and bounding boxes visually inspected and approved."
+    }
+}

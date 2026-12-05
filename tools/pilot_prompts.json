@@ -1,0 +1,37 @@
+
+{
+  "family_id": "F01",
+  "family_name": "Object Identification and Counting",
+  "images": [
+    {
+      "image_id": "F01_S01_V0",
+      "scene_id": "F01_S01",
+      "version": "V0",
+      "prompt": "Photorealistic documentary photograph of a hospital emergency equipment cart, one clearly visible oxygen mask placed on the left side of the top shelf, clean organized medical equipment, realistic hospital background, front camera view, neutral lighting, no people, no text."
+    },
+    {
+      "image_id": "F01_S01_V1",
+      "scene_id": "F01_S01",
+      "version": "V1",
+      "prompt": "Photorealistic documentary photograph of the same hospital emergency equipment cart, two clearly separated oxygen masks placed side by side on the left side of the top shelf, clean organized medical equipment, realistic hospital background, front camera view, neutral lighting, no people, no text."
+    },
+    {
+      "image_id": "F01_S01_V2",
+      "scene_id": "F01_S01",
+      "version": "V2",
+      "prompt": "Photorealistic documentary photograph of the same hospital emergency equipment cart, three clearly separated oxygen masks placed side by side on the left side of the top shelf, clean organized medical equipment, realistic hospital background, front camera view, neutral lighting, no people, no text."
+    },
+    {
+      "image_id": "F01_S02_V0",
+      "scene_id": "F01_S02",
+      "version": "V0",
+      "prompt": "Photorealistic documentary photograph of a hospital emergency equipment cart, one clearly visible capped medical syringe placed on the right side of the top shelf, realistic medical supplies, hospital background, three-quarter camera view, neutral lighting, no people, no text."
+    },
+    {
+      "image_id": "F01_S02_V1",
+      "scene_id": "F01_S02",
+      "version": "V1",
+      "prompt": "Photorealistic documentary photograph of a hospital emergency equipment cart, two clearly separated capped medical syringes placed side by side on the right side of the top shelf, realistic medical supplies, hospital background, three-quarter camera view, neutral lighting, no people, no text."
+    }
+  ]
+}

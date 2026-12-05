@@ -1,0 +1,118 @@
+{
+    "image_id": "F01_S02_V0",
+    "image_path": "dataset/images/F01/candidates/F01_S02_V0.png",
+    "image_properties": {
+        "style": "photorealistic",
+        "width": 1200,
+        "height": 896
+    },
+    "objects": [
+        {
+            "class": "oxygen_mask",
+            "bbox": [
+                268,
+                407,
+                412,
+                579
+            ],
+            "bbox_normalized": [
+                0.223333,
+                0.454241,
+                0.343333,
+                0.646205
+            ],
+            "visibility": "visible"
+        },
+        {
+            "class": "oxygen_mask",
+            "bbox": [
+                415,
+                388,
+                559,
+                554
+            ],
+            "bbox_normalized": [
+                0.345833,
+                0.433036,
+                0.465833,
+                0.618304
+            ],
+            "visibility": "visible"
+        },
+        {
+            "class": "syringe",
+            "bbox": [
+                550,
+                397,
+                607,
+                525
+            ],
+            "bbox_normalized": [
+                0.458333,
+                0.44308,
+                0.505833,
+                0.585938
+            ],
+            "visibility": "visible"
+        },
+        {
+            "class": "syringe",
+            "bbox": [
+                617,
+                404,
+                694,
+                520
+            ],
+            "bbox_normalized": [
+                0.514167,
+                0.450893,
+                0.578333,
+                0.580357
+            ],
+            "visibility": "visible"
+        },
+        {
+            "class": "bandage_roll",
+            "bbox": [
+                673,
+                376,
+                750,
+                476
+            ],
+            "bbox_normalized": [
+                0.560833,
+                0.419643,
+                0.625,
+                0.53125
+            ],
+            "visibility": "visible"
+        },
+        {
+            "class": "gloves",
+            "bbox": [
+                755,
+                358,
+                916,
+                470
+            ],
+            "bbox_normalized": [
+                0.629167,
+                0.399554,
+                0.763333,
+                0.524554
+            ],
+            "visibility": "visible"
+        }
+    ],
+    "object_counts": {
+        "oxygen_mask": 2,
+        "syringe": 2,
+        "bandage_roll": 1,
+        "gloves": 1
+    },
+    "verification": {
+        "ground_truth_verified": true,
+        "verified_by": "manual_visual_inspection",
+        "notes": "All 6 objects and bounding boxes visually inspected and approved."
+    }
+}

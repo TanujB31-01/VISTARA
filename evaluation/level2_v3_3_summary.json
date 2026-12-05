@@ -1,0 +1,58 @@
+{
+    "project": "VISTARA",
+    "scoring_engine": "V3.3",
+    "model": "qwen2.5vl:3b",
+    "total_questions": 200,
+    "correct": 65,
+    "partial": 29,
+    "incorrect": 49,
+    "uncertain": 33,
+    "manual_review": 24,
+    "strict_accuracy_percentage": 32.5,
+    "weighted_automatic_accuracy_percentage": 58.03,
+    "automatic_scored_questions": 143,
+    "automatic_scoring_coverage_percentage": 71.5,
+    "uncertainty_percentage": 16.5,
+    "category_breakdown": {
+        "object_identification": {
+            "partial": 18,
+            "uncertain": 22
+        },
+        "object_counting": {
+            "correct": 23,
+            "incorrect": 27
+        },
+        "presence_absence": {
+            "correct": 40
+        },
+        "spatial_reasoning": {
+            "manual_review": 22,
+            "incorrect": 6,
+            "correct": 2
+        },
+        "missing_item_detection": {
+            "uncertain": 11,
+            "incorrect": 9
+        },
+        "visual_comparison": {
+            "partial": 11,
+            "manual_review": 2,
+            "incorrect": 7
+        }
+    },
+    "methodology_notes": [
+        "V3.3 is a separate scoring engine; V3.2 files are preserved.",
+        "Identification retains V3.2 class-level precision and recall.",
+        "Counting uses closer number-to-object association.",
+        "Spatial object selection uses center_x + center_y, matching the question generator.",
+        "Vague spatial descriptions are sent to manual review.",
+        "Spatial ground truth is checked against verified annotations.",
+        "Comparison supports separate first/second image count sections.",
+        "Comparison supports shared-count descriptions when both images have equal counts.",
+        "Comparison status can be inferred from complete separate count sections.",
+        "Conflicting comparison status and count claims are sent to manual review.",
+        "Missing-item questions test cross-family absent-object detection, not clinical inventory readiness.",
+        "Uncertain answers are reported separately.",
+        "All metrics remain preliminary until manual validation."
+    ]
+}

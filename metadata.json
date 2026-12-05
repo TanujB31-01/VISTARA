@@ -1,0 +1,85 @@
+[
+  {
+    "image_id": "EC001",
+    "image": "images/EC001.png",
+    "scene_type": "emergency_equipment_cart",
+    "objects": [
+      "patient_monitor",
+      "oxygen_mask",
+      "syringe",
+      "medical_gloves",
+      "bandage_roll",
+      "medical_supply_container"
+    ],
+    "oxygen_mask_count": 1,
+    "syringe_position": "front_middle",
+    "bandage_roll_present": true,
+    "scene_state": "baseline"
+  },
+  {
+    "image_id": "EC002",
+    "image": "images/EC002.png",
+    "scene_type": "emergency_equipment_cart",
+    "objects": [
+      "patient_monitor",
+      "syringe",
+      "medical_gloves",
+      "bandage_roll",
+      "medical_supply_container"
+    ],
+    "oxygen_mask_count": 0,
+    "syringe_position": "front_middle",
+    "bandage_roll_present": true,
+    "scene_state": "oxygen_mask_missing"
+  },
+  {
+    "image_id": "EC003",
+    "image": "images/EC003.png",
+    "scene_type": "emergency_equipment_cart",
+    "objects": [
+      "patient_monitor",
+      "oxygen_mask",
+      "syringe",
+      "medical_gloves",
+      "bandage_roll",
+      "medical_supply_container"
+    ],
+    "oxygen_mask_count": 2,
+    "syringe_position": "front_middle",
+    "bandage_roll_present": true,
+    "scene_state": "extra_oxygen_mask"
+  },
+  {
+    "image_id": "EC004",
+    "image": "images/EC004.png",
+    "scene_type": "emergency_equipment_cart",
+    "objects": [
+      "patient_monitor",
+      "oxygen_mask",
+      "syringe",
+      "medical_gloves",
+      "bandage_roll",
+      "medical_supply_container"
+    ],
+    "oxygen_mask_count": 2,
+    "syringe_position": "upper_right_near_bandage",
+    "bandage_roll_present": true,
+    "scene_state": "syringe_misplaced_with_two_masks"
+  },
+  {
+    "image_id": "EC005",
+    "image": "images/EC005.png",
+    "scene_type": "emergency_equipment_cart",
+    "objects": [
+      "patient_monitor",
+      "oxygen_mask",
+      "syringe",
+      "medical_gloves",
+      "medical_supply_container"
+    ],
+    "oxygen_mask_count": 2,
+    "syringe_position": "upper_right",
+    "bandage_roll_present": false,
+    "scene_state": "bandage_missing_with_two_masks"
+  }
+]

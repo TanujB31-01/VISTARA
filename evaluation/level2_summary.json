@@ -1,0 +1,40 @@
+{
+    "model": "qwen2.5vl:3b",
+    "total_questions": 200,
+    "overall_classification": {
+        "incorrect": 49,
+        "uncertain": 33,
+        "partial": 5,
+        "correct": 63,
+        "manual_review": 50
+    },
+    "uncertainty_percentage": 16.5,
+    "automatic_scored_questions": 117,
+    "automatic_accuracy_percentage": 54.74358974358974,
+    "manual_review_required": 50,
+    "category_breakdown": {
+        "object_identification": {
+            "incorrect": 13,
+            "uncertain": 22,
+            "partial": 5
+        },
+        "object_counting": {
+            "correct": 23,
+            "incorrect": 27
+        },
+        "presence_absence": {
+            "correct": 40
+        },
+        "spatial_reasoning": {
+            "manual_review": 30
+        },
+        "missing_item_detection": {
+            "uncertain": 11,
+            "incorrect": 9
+        },
+        "visual_comparison": {
+            "manual_review": 20
+        }
+    },
+    "note": "Preliminary automatic scores only. Spatial reasoning and visual comparison require manual review. Unsupported object claims should be checked against annotations."
+}
